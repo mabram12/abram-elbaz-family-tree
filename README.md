@@ -1,6 +1,6 @@
 # Abram and Elbaz family tree
 
-A family tree and history covering 113 people, from Bukhara, Kokand and Morocco to London.
+A family tree and history covering 127 people, from Bukhara, Kokand, Fez, Mogador and Casablanca to London.
 
 - `family-tree-one-file.html`: the whole page in one file. Download it and open it in any browser. This is the easiest one to send to people.
 - `index.html`, `data.js`, `img/`: the same page as separate files. Edit people, dates and sources in `data.js`.
