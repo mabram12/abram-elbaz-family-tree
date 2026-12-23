@@ -146,8 +146,10 @@
 1 DEAT
 2 DATE 1921
 1 NOTE Your great-great-grandfather. He died of typhus. An “Abramov Izrail” appears in a published list of Kokand’s first-guild merchants, the highest merchant rank. The name and city fit
-2 CONC , but nothing else yet proves it is him. Sources: The family book, photographed pages; Rybakov, “On the Bukharan Jewish merchant class”, Bukharian Times no. 542 (Russian) https://w
-2 CONC ww.bukhariantimes.org/wp-content/uploads/2023/06/bt-542_BukharianTimes_opt.mobil_.pdf
+2 CONC , but nothing else yet proves it is him. Another family’s tree on MyHeritage has him as Israel Talmudi Abramov, died 1921, married to a Suleimanova, with daughters Esther Mammon an
+2 CONC d Adino Hahamov. That matches the book closely. It gives him eight children, where the book names seven, so one may be missing here. Sources: The family book, photographed pages; R
+2 CONC ybakov, “On the Bukharan Jewish merchant class”, Bukharian Times no. 542 (Russian) https://www.bukhariantimes.org/wp-content/uploads/2023/06/bt-542_BukharianTimes_opt.mobil_.pdf; M
+2 CONC yHeritage member trees, Israel Abramov https://www.myheritage.com/names/israel_abramov
 1 FAMC @F17@
 1 FAMS @F19@
 0 @I21@ INDI
@@ -159,7 +161,9 @@
 1 FAMS @F19@
 0 @I22@ INDI
 1 NAME Ribi /Abramov/
-1 NOTE Israel’s brother or sister. Sources: The family book, photographed pages
+1 NOTE Israel’s brother or sister. A MyHeritage tree has a Ribi Abramov, 1870–1939, with a brother Yosef and one other sibling, married to Hevsi, with five children including Emma Davydo
+2 CONC v and Hiskiyo. This is probably the same person, but not certain. Sources: The family book, photographed pages; MyHeritage member trees, Ribi Abramov https://www.myheritage.com/nam
+2 CONC es/ribi_abramov
 1 FAMC @F17@
 1 FAMS @F18@
 0 @I23@ INDI
@@ -169,12 +173,14 @@
 2 DATE 1873
 1 DEAT
 2 DATE 1940
-1 NOTE Shown under Ribi, most likely Ribi’s daughter. Sources: The family book, photographed pages
+1 NOTE Shown under Ribi in the book. I first read her as Ribi’s daughter, but if Ribi was born in 1870 as MyHeritage suggests, that can’t be right. She may have been Ribi’s wife. Please c
+2 CONC heck the book. Sources: The family book, photographed pages; MyHeritage member trees, Ribi Abramov https://www.myheritage.com/names/ribi_abramov
 1 FAMC @F18@
 0 @I24@ INDI
 1 NAME Joseph /Abramov/
 1 SEX M
-1 NOTE Israel’s brother. The book also notes unnamed sisters. Sources: The family book, photographed pages
+1 NOTE Israel’s brother. The book also notes unnamed sisters. A MyHeritage tree lists him as Yosef Abramov Kusa, with the year 1876, probably his birth. Sources: The family book, photogra
+2 CONC phed pages; MyHeritage member trees, Israel Abramov https://www.myheritage.com/names/israel_abramov
 1 FAMC @F17@
 0 @I25@ INDI
 1 NAME Yona /Abramov/
@@ -189,7 +195,8 @@
 0 @I27@ INDI
 1 NAME Esther /Abramova/
 1 SEX F
-1 NOTE Sources: The family book, photographed pages
+1 NOTE Listed on MyHeritage as Esther Mammon, born Abramov. Sources: The family book, photographed pages; MyHeritage member trees, Israel Abramov https://www.myheritage.com/names/israel_a
+2 CONC bramov
 1 FAMC @F19@
 1 FAMS @F21@
 0 @I28@ INDI
@@ -220,7 +227,8 @@
 0 @I33@ INDI
 1 NAME Adino /Abramova/
 1 SEX F
-1 NOTE Sources: The family book, photographed pages
+1 NOTE Listed on MyHeritage as Adino Hahamov, born Abramov. Sources: The family book, photographed pages; MyHeritage member trees, Israel Abramov https://www.myheritage.com/names/israel_a
+2 CONC bramov
 1 FAMC @F19@
 1 FAMS @F22@
 0 @I34@ INDI
@@ -480,13 +488,19 @@
 1 SEX M
 1 BIRT
 2 DATE 1921
-1 NOTE Sources: The family book, photographed pages
+1 DEAT
+2 DATE 2014
+1 NOTE Yaffa’s youngest brother. MyHeritage has him as Lev Yakovlevitch Kalendarev, married to Faina Aronov, who died in 2014 aged 92. His birth year, wife and father’s name all match th
+2 CONC e book. Sources: The family book, photographed pages; MyHeritage member trees, Lev Kalendarev https://www.myheritage.com/names/lev_kalendarev
 1 FAMC @F8@
 1 FAMS @F14@
 0 @I78@ INDI
-1 NAME Fanya
+1 NAME Fanya /Aronov/
 1 SEX F
-1 NOTE Sources: The family book, photographed pages
+1 BIRT
+2 DATE 1927
+1 NOTE Faina in full. Her maiden name and birth year come from MyHeritage. Sources: The family book, photographed pages; MyHeritage member trees, Lev Kalendarev https://www.myheritage.com
+2 CONC /names/lev_kalendarev
 1 FAMS @F14@
 0 @I79@ INDI
 1 NAME Edik /Kalendarev/
