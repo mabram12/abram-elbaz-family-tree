@@ -10,39 +10,38 @@
 0 @I1@ INDI
 1 NAME Michael /Abram/
 1 SEX M
-1 NOTE You. Your great-grandfather Misha’s name in full was Mishael. Sources: Told by Mikey
+1 NOTE Mikey’s great-grandfather Misha’s name in full was Mishael. Sources: Told by Mikey
 1 FAMC @F31@
 0 @I2@ INDI
 1 NAME Deborah /Abram/
 1 SEX F
-1 NOTE Your sibling, and the only one of the four in the printed tree, so the book was probably made before the rest of you were born. Sources: Told by Mikey; The family book, photographe
-2 CONC d pages
+1 NOTE The only one of the four in the printed tree, so the book was probably made before the other three were born. Sources: Told by Mikey; The family book, photographed pages
 1 FAMC @F31@
 0 @I3@ INDI
 1 NAME Joshua /Abram/
 1 SEX M
-1 NOTE Your sibling. Sources: Told by Mikey
+1 NOTE Sources: Told by Mikey
 1 FAMC @F31@
 0 @I4@ INDI
 1 NAME Katie /Abram/
 1 SEX F
-1 NOTE Your sibling. Sources: Told by Mikey
+1 NOTE Sources: Told by Mikey
 1 FAMC @F31@
 0 @I5@ INDI
 1 NAME Anthony /Abram/
 1 SEX M
 1 BIRT
 2 DATE 1961
-1 NOTE Your father. Companies House spells his name Antony Simon Abram, a director of the family company M. Abram Limited. Sources: Told by Mikey; The family book, photographed pages; Com
-2 CONC panies House, M. Abram Limited, officers https://pay.company-information.service.gov.uk/company/00681277/officers; Endole, M. Abram Limited https://open.endole.co.uk/insight/compan
-2 CONC y/00681277-m-abram-limited
+1 NOTE Companies House spells his name Antony Simon Abram, a director of the family company M. Abram Limited. Sources: Told by Mikey; The family book, photographed pages; Companies House
+2 CONC , M. Abram Limited, officers https://pay.company-information.service.gov.uk/company/00681277/officers; Endole, M. Abram Limited https://open.endole.co.uk/insight/company/00681277-m
+2 CONC -abram-limited
 1 FAMC @F28@
 1 FAMS @F31@
 0 @I6@ INDI
 1 NAME Patricia /Elbaz/
 1 SEX F
-1 NOTE Your mother. She left Morocco when she was 12. The Jewish Chronicle announced her engagement to Tony, and their wedding at Bevis Marks Synagogue in London. Sources: Told by Mikey
-2 CONC ; The family book, photographed pages; The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
+1 NOTE She left Morocco when she was 12. The Jewish Chronicle announced her engagement to Tony, and their wedding at Bevis Marks Synagogue in London. Sources: Told by Mikey; The family bo
+2 CONC ok, photographed pages; The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
 1 FAMS @F31@
 1 FAMC @F33@
 0 @I7@ INDI
@@ -50,41 +49,52 @@
 1 SEX M
 1 NOTE Tony’s brother. Sources: Told by Mikey; The family book, photographed pages
 1 FAMC @F28@
-1 FAMS @F29@
 0 @I8@ INDI
-1 NAME Tambi
-1 NOTE Jeremy’s wife or partner in the printed tree. Sources: The family book, photographed pages
-1 FAMS @F29@
-0 @I9@ INDI
 1 NAME Joanne /Abram/
 1 SEX F
 1 BIRT
 2 DATE 1965
-1 NOTE Tony’s sister. Almost certainly the Joanne Malka Carton who is a director and secretary of M. Abram Limited. Malka matches Malko, the name of her great-great-grandmother. Sources
-2 CONC : Told by Mikey; The family book, photographed pages; Companies House, M. Abram Limited, officers https://pay.company-information.service.gov.uk/company/00681277/officers
+1 NOTE Tony’s sister. She married Richard Carton, and they have two sons, Jack and Daniel. Companies House lists her as Joanne Malka Carton, a director and secretary of M. Abram Limited
+2 CONC . Malka matches Malko, the name of her great-great-grandmother. Sources: Told by Mikey; The family book, photographed pages; Companies House, M. Abram Limited, officers https://pay
+2 CONC .company-information.service.gov.uk/company/00681277/officers
 1 FAMC @F28@
+1 FAMS @F29@
+0 @I9@ INDI
+1 NAME Richard /Carton/
+1 NOTE Married Joanne. Sources: Told by Mikey
+1 FAMS @F29@
 0 @I10@ INDI
+1 NAME Jack /Carton/
+1 SEX M
+1 NOTE Joanne and Richard’s son. Sources: Told by Mikey
+1 FAMC @F29@
+0 @I11@ INDI
+1 NAME Daniel /Carton/
+1 SEX M
+1 NOTE Joanne and Richard’s son. Sources: Told by Mikey
+1 FAMC @F29@
+0 @I12@ INDI
 1 NAME Michael /Abram/
 1 SEX M
 1 BIRT
 2 DATE 1928
-1 NOTE Your grandfather. He made the journey from Kokand to London with his mother Yaffa, leaving in October 1932 aged three and arriving in December 1936. Companies House lists him as Is
-2 CONC aac Michael Abram, a director of M. Abram Limited until 2000. Isaac was the name of his great-grandfather, Isaac Vadyaev. Sources: The family book, photographed pages; Companies Ho
-2 CONC use, M. Abram Limited, officers https://pay.company-information.service.gov.uk/company/00681277/officers
+1 NOTE He made the journey from Kokand to London with his mother Yaffa, leaving in October 1932 aged three and arriving in December 1936. Companies House lists him as Isaac Michael Abram
+2 CONC , a director of M. Abram Limited until 2000. Isaac was the name of his great-grandfather, Isaac Vadyaev. Sources: The family book, photographed pages; Companies House, M. Abram Lim
+2 CONC ited, officers https://pay.company-information.service.gov.uk/company/00681277/officers
 1 FAMC @F27@
 1 FAMS @F28@
-0 @I11@ INDI
+0 @I13@ INDI
 1 NAME Judith /Alexander/
 1 SEX F
 1 BIRT
 2 DATE 1935
 1 DEAT
 2 DATE 1984
-1 NOTE Your grandmother. The book leaves out her maiden name. The Jewish Chronicle announced her engagement to Michael as the only child of Mr and Mrs Sidney Alexander. Sources: The famil
-2 CONC y book, photographed pages; The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
+1 NOTE The book leaves out her maiden name. The Jewish Chronicle announced her engagement to Michael as the only child of Mr and Mrs Sidney Alexander. Sources: The family book, photograph
+2 CONC ed pages; The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
 1 FAMS @F28@
-1 FAMC @F37@
-0 @I12@ INDI
+1 FAMC @F41@
+0 @I14@ INDI
 1 NAME Helena /Abram/
 1 SEX F
 1 BIRT
@@ -92,7 +102,7 @@
 1 NOTE Michael’s sister, born after the family reached London. Listed as Shalamuth Helena Abram, a director of the family company until 1992. Sources: The family book, photographed pages
 2 CONC ; Companies House, M. Abram Limited, officers https://pay.company-information.service.gov.uk/company/00681277/officers
 1 FAMC @F27@
-0 @I13@ INDI
+0 @I15@ INDI
 1 NAME David /Abram/
 1 SEX M
 1 BIRT
@@ -101,71 +111,71 @@
 2 CONC d, officers https://pay.company-information.service.gov.uk/company/00681277/officers; Endole, M. Abram Limited https://open.endole.co.uk/insight/company/00681277-m-abram-limited
 1 FAMC @F27@
 1 FAMS @F30@
-0 @I14@ INDI
+0 @I16@ INDI
 1 NAME Vicky
 1 SEX F
 1 NOTE David’s wife. Sources: The family book, photographed pages
 1 FAMS @F30@
-0 @I15@ INDI
+0 @I17@ INDI
 1 NAME Josie /Abram/
 1 SEX F
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F30@
-0 @I16@ INDI
+0 @I18@ INDI
 1 NAME Stephen /Abram/
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F30@
-0 @I17@ INDI
+0 @I19@ INDI
 1 NAME Thomas /Abram/
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F30@
-0 @I18@ INDI
+0 @I20@ INDI
 1 NAME Mishael /Abram/
 1 SEX M
 1 BIRT
 2 DATE 1905
 1 DEAT
 2 DATE 1976
-1 NOTE Your great-grandfather. The surname Abramov became Abram. The family company, M. Abram Limited, was set up on 20 January 1961 and carries his initial. Sources: The family book, pho
-2 CONC tographed pages; Companies House, M. Abram Limited, officers https://pay.company-information.service.gov.uk/company/00681277/officers; Endole, M. Abram Limited https://open.endole.
-2 CONC co.uk/insight/company/00681277-m-abram-limited
+1 NOTE The surname Abramov became Abram. The family company, M. Abram Limited, was set up on 20 January 1961 and carries his initial. Sources: The family book, photographed pages; Compani
+2 CONC es House, M. Abram Limited, officers https://pay.company-information.service.gov.uk/company/00681277/officers; Endole, M. Abram Limited https://open.endole.co.uk/insight/company/00
+2 CONC 681277-m-abram-limited
 1 FAMC @F19@
 1 FAMS @F27@
-0 @I19@ INDI
+0 @I21@ INDI
 1 NAME Yaffa /Kalendarev/
 1 SEX F
 1 BIRT
 2 DATE 1908
 1 DEAT
 2 DATE 1999
-1 NOTE Your great-grandmother. She left Kokand on 22 October 1932 with her young son Michael and reached London on 3 December 1936. Companies House lists her as Jaffa Abram, born in Novem
-2 CONC ber 1908, a director until January 1992, when she was 83. She died in 1999. Sources: The family book, photographed pages; Companies House, M. Abram Limited, officers https://pay.co
-2 CONC mpany-information.service.gov.uk/company/00681277/officers; England and Wales death records, on MyHeritage https://www.myheritage.com/research; The Jewish Chronicle, family notices
-2 CONC , on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
+1 NOTE She left Kokand on 22 October 1932 with her young son Michael and reached London on 3 December 1936. Companies House lists her as Jaffa Abram, born in November 1908, a director unt
+2 CONC il January 1992, when she was 83. She died in 1999. Sources: The family book, photographed pages; Companies House, M. Abram Limited, officers https://pay.company-information.servic
+2 CONC e.gov.uk/company/00681277/officers; England and Wales death records, on MyHeritage https://www.myheritage.com/research; The Jewish Chronicle, family notices, on MyHeritage https://
+2 CONC www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
 1 FAMC @F8@
 1 FAMS @F27@
-0 @I20@ INDI
+0 @I22@ INDI
 1 NAME Israel /Abramov/
 1 SEX M
 1 DEAT
 2 DATE 1921
-1 NOTE Your great-great-grandfather. He died of typhus. An “Abramov Izrail” appears in a published list of Kokand’s first-guild merchants, the highest merchant rank. The name and city fit
-2 CONC , but nothing else yet proves it is him. Another family’s tree on MyHeritage has him as Israel Talmudi Abramov, died 1921, married to a Suleimanova, with daughters Esther Mammon an
-2 CONC d Adino Hahamov. That matches the book closely. It gives him eight children, where the book names seven, so one may be missing here. Sources: The family book, photographed pages; R
-2 CONC ybakov, “On the Bukharan Jewish merchant class”, Bukharian Times no. 542 (Russian) https://www.bukhariantimes.org/wp-content/uploads/2023/06/bt-542_BukharianTimes_opt.mobil_.pdf; M
-2 CONC yHeritage member trees, Israel Abramov https://www.myheritage.com/names/israel_abramov
+1 NOTE He died of typhus. An “Abramov Izrail” appears in a published list of Kokand’s first-guild merchants, the highest merchant rank. The name and city fit, but nothing else yet prove
+2 CONC s it is him. Another family’s tree on MyHeritage has him as Israel Talmudi Abramov, died 1921, married to a Suleimanova, with daughters Esther Mammon and Adino Hahamov. That matche
+2 CONC s the book closely. It gives him eight children, where the book names seven, so one may be missing here. Sources: The family book, photographed pages; Rybakov, “On the Bukharan Jew
+2 CONC ish merchant class”, Bukharian Times no. 542 (Russian) https://www.bukhariantimes.org/wp-content/uploads/2023/06/bt-542_BukharianTimes_opt.mobil_.pdf; MyHeritage member trees, Isra
+2 CONC el Abramov https://www.myheritage.com/names/israel_abramov
 1 FAMC @F17@
 1 FAMS @F19@
-0 @I21@ INDI
+0 @I23@ INDI
 1 NAME Sara /Suleimanova/
 1 SEX F
 1 DEAT
 2 DATE 1941
-1 NOTE Your great-great-grandmother. Sources: The family book, photographed pages
+1 NOTE Sources: The family book, photographed pages
 1 FAMS @F19@
-0 @I22@ INDI
+0 @I24@ INDI
 1 NAME Ribi /Abramov/
 1 SEX M
 1 BIRT
@@ -177,7 +187,7 @@
 2 CONC ://www.myheritage.com/research
 1 FAMC @F17@
 1 FAMS @F18@
-0 @I23@ INDI
+0 @I25@ INDI
 1 NAME Sara
 1 SEX F
 1 BIRT
@@ -187,239 +197,237 @@
 1 NOTE Shown under Ribi in the book. MyHeritage has Ribi born in 1870, so she can’t be his daughter. She was probably his wife, so that is where she is placed here, but MyHeritage names h
 2 CONC is wife as Hevsi. Please check the book. Sources: The family book, photographed pages; MyHeritage member trees, Ribi Abramov https://www.myheritage.com/names/ribi_abramov
 1 FAMS @F18@
-0 @I24@ INDI
+0 @I26@ INDI
 1 NAME Joseph /Abramov/
 1 SEX M
 1 NOTE Israel’s brother. The book also notes unnamed sisters. A MyHeritage tree lists him as Yosef Abramov Kusa, with the year 1876, probably his birth. Sources: The family book, photogra
 2 CONC phed pages; MyHeritage member trees, Israel Abramov https://www.myheritage.com/names/israel_abramov
 1 FAMC @F17@
-0 @I25@ INDI
+0 @I27@ INDI
 1 NAME Yona /Abramov/
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F19@
 1 FAMS @F20@
-0 @I26@ INDI
+0 @I28@ INDI
 1 NAME Mira
 1 NOTE Sources: The family book, photographed pages
 1 FAMS @F20@
-0 @I27@ INDI
+0 @I29@ INDI
 1 NAME Esther /Abramova/
 1 SEX F
 1 NOTE Listed on MyHeritage as Esther Mammon, born Abramov. Sources: The family book, photographed pages; MyHeritage member trees, Israel Abramov https://www.myheritage.com/names/israel_a
 2 CONC bramov
 1 FAMC @F19@
 1 FAMS @F21@
-0 @I28@ INDI
+0 @I30@ INDI
 1 NAME Rafael /Mammonov/
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMS @F21@
-0 @I29@ INDI
+0 @I31@ INDI
 1 NAME Rachelle /Mammonov/
 1 SEX F
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F21@
-0 @I30@ INDI
+0 @I32@ INDI
 1 NAME Berta /Mammonov/
 1 SEX F
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F21@
-0 @I31@ INDI
+0 @I33@ INDI
 1 NAME Frieda /Mammonov/
 1 SEX F
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F21@
-0 @I32@ INDI
+0 @I34@ INDI
 1 NAME Elizabeth /Mammonov/
 1 SEX F
 1 NOTE This name is under the glare in the photo. “Elizabeth” is my best reading, so please check it in the book. Sources: The family book, photographed pages
 1 FAMC @F21@
-0 @I33@ INDI
+0 @I35@ INDI
 1 NAME Adino /Abramova/
 1 SEX F
 1 NOTE Listed on MyHeritage as Adino Hahamov, born Abramov. Sources: The family book, photographed pages; MyHeritage member trees, Israel Abramov https://www.myheritage.com/names/israel_a
 2 CONC bramov
 1 FAMC @F19@
 1 FAMS @F22@
-0 @I34@ INDI
+0 @I36@ INDI
 1 NAME Ari /Khakhamov/
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMS @F22@
-0 @I35@ INDI
+0 @I37@ INDI
 1 NAME Yaffa /Khakhamov/
 1 SEX F
 1 NOTE Married a Pinkhasov. Sources: The family book, photographed pages
 1 FAMC @F22@
 1 FAMS @F23@
-0 @I36@ INDI
+0 @I38@ INDI
 1 NAME /Pinkhasov/
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMS @F23@
-0 @I37@ INDI
+0 @I39@ INDI
 1 NAME Hannah /Khakhamov/
 1 SEX F
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F22@
-0 @I38@ INDI
+0 @I40@ INDI
 1 NAME Mira /Khakhamov/
 1 SEX F
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F22@
-0 @I39@ INDI
+0 @I41@ INDI
 1 NAME Daniel /Khakhamov/
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F22@
-0 @I40@ INDI
+0 @I42@ INDI
 1 NAME Evgeniya /Khakhamov/
 1 SEX F
 1 NOTE Married a Vinnikov. Sources: The family book, photographed pages
 1 FAMC @F22@
 1 FAMS @F24@
-0 @I41@ INDI
+0 @I43@ INDI
 1 NAME /Vinnikov/
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMS @F24@
-0 @I42@ INDI
+0 @I44@ INDI
 1 NAME Nadya /Pinkhasov/
 1 SEX F
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F23@
-0 @I43@ INDI
+0 @I45@ INDI
 1 NAME Garik /Pinkhasov/
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F23@
-0 @I44@ INDI
+0 @I46@ INDI
 1 NAME Lyonya /Vinnikov/
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F24@
-0 @I45@ INDI
+0 @I47@ INDI
 1 NAME Dina /Vinnikov/
 1 SEX F
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F24@
-0 @I46@ INDI
+0 @I48@ INDI
 1 NAME Sepora /Abramova/
 1 SEX F
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F19@
 1 FAMS @F25@
-0 @I47@ INDI
+0 @I49@ INDI
 1 NAME /Khakhamov/
 1 SEX M
 1 NOTE First name not given in the book. Sources: The family book, photographed pages
 1 FAMS @F25@
-0 @I48@ INDI
+0 @I50@ INDI
 1 NAME Shlomo /Khakhamov/
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F25@
-0 @I49@ INDI
+0 @I51@ INDI
 1 NAME Yurik /Khakhamov/
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F25@
-0 @I50@ INDI
+0 @I52@ INDI
 1 NAME Joseph /Khakhamov/
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F25@
-0 @I51@ INDI
+0 @I53@ INDI
 1 NAME Shaul /Khakhamov/
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F25@
-0 @I52@ INDI
+0 @I54@ INDI
 1 NAME Jonathan /Khakhamov/
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F25@
-0 @I53@ INDI
+0 @I55@ INDI
 1 NAME Mazal /Abramova/
 1 SEX F
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F19@
 1 FAMS @F26@
-0 @I54@ INDI
+0 @I56@ INDI
 1 NAME /Uvadyaev/
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMS @F26@
-0 @I55@ INDI
+0 @I57@ INDI
 1 NAME Tamara /Uvadyaev/
 1 SEX F
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F26@
-0 @I56@ INDI
+0 @I58@ INDI
 1 NAME Yasha /Uvadyaev/
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F26@
-0 @I57@ INDI
+0 @I59@ INDI
 1 NAME Avram /Uvadyaev/
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F26@
-0 @I58@ INDI
+0 @I60@ INDI
 1 NAME Avigail /Abramova/
 1 SEX F
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F19@
-0 @I59@ INDI
+0 @I61@ INDI
 1 NAME Joseph Shalom /Kalendarev/
 1 SEX M
-1 NOTE Your 3× great-grandfather. The book calls him Joseph Shalom. A published list of Kokand’s first-guild merchants has a “Kalendarev Yusuf-Shalom”: same names, same city, right genera
-2 CONC tion, so very probably him. Sources: The family book, photographed pages; Rybakov, “On the Bukharan Jewish merchant class”, Bukharian Times no. 542 (Russian) https://www.bukhariant
-2 CONC imes.org/wp-content/uploads/2023/06/bt-542_BukharianTimes_opt.mobil_.pdf
+1 NOTE The book calls him Joseph Shalom. A published list of Kokand’s first-guild merchants has a “Kalendarev Yusuf-Shalom”: same names, same city, right generation, so very probably him
+2 CONC . Sources: The family book, photographed pages; Rybakov, “On the Bukharan Jewish merchant class”, Bukharian Times no. 542 (Russian) https://www.bukhariantimes.org/wp-content/upload
+2 CONC s/2023/06/bt-542_BukharianTimes_opt.mobil_.pdf
 1 FAMS @F5@
 1 FAMS @F6@
 1 FAMS @F7@
-0 @I60@ INDI
+0 @I62@ INDI
 1 NAME Malko
 1 SEX F
 1 NOTE Joseph Shalom’s first wife. Sources: The family book, photographed pages
 1 FAMS @F6@
-0 @I61@ INDI
+0 @I63@ INDI
 1 NAME Panir
 1 SEX F
 1 NOTE Joseph Shalom’s second wife. The way the lines are drawn doesn’t make clear which wife was Yacob’s mother. Sources: The family book, photographed pages
 1 FAMS @F7@
-0 @I62@ INDI
+0 @I64@ INDI
 1 NAME Sarah /Kalendarev/
 1 SEX F
 1 NOTE Yacob’s sister. Sources: The family book, photographed pages
 1 FAMC @F5@
-0 @I63@ INDI
+0 @I65@ INDI
 1 NAME Yacob Shalom /Kalendarev/
 1 SEX M
 1 BIRT
 2 DATE 1889
 1 DEAT
 2 DATE 1941
-1 NOTE Your great-great-grandfather. The book says he was shot in 1941 at Solovki. The Solovki prison closed in 1939, so either the year or the place may be slightly off. A search of Russ
-2 CONC ia’s victims-of-repression databases under Календарев could settle it. Sources: The family book, photographed pages; Wikipedia, Solovki prison camp https://en.wikipedia.org/wiki/So
-2 CONC lovki_prison_camp
+1 NOTE The book says he was shot in 1941 at Solovki. The Solovki prison closed in 1939, so either the year or the place may be slightly off. A search of Russia’s victims-of-repression dat
+2 CONC abases under Календарев could settle it. Sources: The family book, photographed pages; Wikipedia, Solovki prison camp https://en.wikipedia.org/wiki/Solovki_prison_camp
 1 FAMC @F5@
 1 FAMS @F8@
-0 @I64@ INDI
+0 @I66@ INDI
 1 NAME Panina /Vadyaeva/
 1 SEX F
 1 BIRT
 2 DATE 1892
 1 DEAT
 2 DATE 1959
-1 NOTE Your great-great-grandmother, from the wealthiest Bukharan Jewish merchant family in Kokand. The book dates her engagement to 1905, which would make her about 13, so one of the dat
-2 CONC es may be out. Sources: The family book, photographed pages; Doca Tours, “Golden age of Bukhara Jews: oligarchs of Kokand” https://doca-tours.com/golden-age-of-bukhara-jews-oligarc
-2 CONC hs-of-kokand/
+1 NOTE From the wealthiest Bukharan Jewish merchant family in Kokand. The book dates her engagement to 1905, which would make her about 13, so one of the dates may be out. Sources: The fa
+2 CONC mily book, photographed pages; Doca Tours, “Golden age of Bukhara Jews: oligarchs of Kokand” https://doca-tours.com/golden-age-of-bukhara-jews-oligarchs-of-kokand/
 1 FAMC @F3@
 1 FAMS @F8@
-0 @I65@ INDI
+0 @I67@ INDI
 1 NAME Isaak /Kalendarev/
 1 SEX M
 1 BIRT
@@ -429,17 +437,17 @@
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F8@
 1 FAMS @F9@
-0 @I66@ INDI
+0 @I68@ INDI
 1 NAME Lisa
 1 SEX F
 1 NOTE Sources: The family book, photographed pages
 1 FAMS @F9@
-0 @I67@ INDI
+0 @I69@ INDI
 1 NAME Robert /Kalendarev/
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F9@
-0 @I68@ INDI
+0 @I70@ INDI
 1 NAME Maria /Kalendarev/
 1 SEX F
 1 BIRT
@@ -447,23 +455,23 @@
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F8@
 1 FAMS @F10@
-0 @I69@ INDI
+0 @I71@ INDI
 1 NAME Robert
 1 SEX M
 1 NOTE Maria’s son. Surname not given. Sources: The family book, photographed pages
 1 FAMC @F10@
 1 FAMS @F11@
-0 @I70@ INDI
+0 @I72@ INDI
 1 NAME Nelly
 1 SEX F
 1 NOTE Sources: The family book, photographed pages
 1 FAMS @F11@
-0 @I71@ INDI
+0 @I73@ INDI
 1 NAME Ina
 1 SEX F
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F11@
-0 @I72@ INDI
+0 @I74@ INDI
 1 NAME Benjamin /Kalendarev/
 1 SEX M
 1 BIRT
@@ -473,28 +481,28 @@
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F8@
 1 FAMS @F12@
-0 @I73@ INDI
+0 @I75@ INDI
 1 NAME Ida
 1 SEX F
 1 NOTE Sources: The family book, photographed pages
 1 FAMS @F12@
-0 @I74@ INDI
+0 @I76@ INDI
 1 NAME Marik /Kalendarev/
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F12@
 1 FAMS @F13@
-0 @I75@ INDI
+0 @I77@ INDI
 1 NAME Rita
 1 SEX F
 1 NOTE Sources: The family book, photographed pages
 1 FAMS @F13@
-0 @I76@ INDI
+0 @I78@ INDI
 1 NAME Unnamed
 1 SEX F
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F13@
-0 @I77@ INDI
+0 @I79@ INDI
 1 NAME Lyova /Kalendarev/
 1 SEX M
 1 BIRT
@@ -505,7 +513,7 @@
 2 CONC e book. Sources: The family book, photographed pages; MyHeritage member trees, Lev Kalendarev https://www.myheritage.com/names/lev_kalendarev
 1 FAMC @F8@
 1 FAMS @F14@
-0 @I78@ INDI
+0 @I80@ INDI
 1 NAME Fanya /Aronov/
 1 SEX F
 1 BIRT
@@ -513,89 +521,89 @@
 1 NOTE Faina in full. Her maiden name and birth year come from MyHeritage. Sources: The family book, photographed pages; MyHeritage member trees, Lev Kalendarev https://www.myheritage.com
 2 CONC /names/lev_kalendarev
 1 FAMS @F14@
-0 @I79@ INDI
+0 @I81@ INDI
 1 NAME Edik /Kalendarev/
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F14@
 1 FAMS @F15@
-0 @I80@ INDI
+0 @I82@ INDI
 1 NAME Zuleika
 1 SEX F
 1 NOTE Sources: The family book, photographed pages
 1 FAMS @F15@
-0 @I81@ INDI
+0 @I83@ INDI
 1 NAME Marina /Kalendarev/
 1 SEX F
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F15@
-0 @I82@ INDI
+0 @I84@ INDI
 1 NAME Roman /Kalendarev/
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F15@
-0 @I83@ INDI
+0 @I85@ INDI
 1 NAME Esther /Kalendarev/
 1 SEX F
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F14@
 1 FAMS @F16@
-0 @I84@ INDI
+0 @I86@ INDI
 1 NAME Boris
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMS @F16@
-0 @I85@ INDI
+0 @I87@ INDI
 1 NAME Ira
 1 SEX F
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F16@
-0 @I86@ INDI
+0 @I88@ INDI
 1 NAME Zhenya
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F16@
-0 @I87@ INDI
+0 @I89@ INDI
 1 NAME Isaac /Vadyaev/
 1 SEX M
-1 NOTE Your 3× great-grandfather. Chaim’s eldest son, Isaak-Borukh in Russian sources, a first-guild merchant who headed the Vadyaev trading house. Sources: The family book, photographe
-2 CONC d pages; Rybakov, “On the Bukharan Jewish merchant class”, Bukharian Times no. 542 (Russian) https://www.bukhariantimes.org/wp-content/uploads/2023/06/bt-542_BukharianTimes_opt.mob
-2 CONC il_.pdf; Doca Tours, “Golden age of Bukhara Jews: oligarchs of Kokand” https://doca-tours.com/golden-age-of-bukhara-jews-oligarchs-of-kokand/; Vavilova, “The Vadyaevs”, Letters abo
-2 CONC ut Tashkent, 2013 (Russian) https://mytashkent.uz/2013/08/29/vad-yaevy/
+1 NOTE Chaim’s eldest son, Isaak-Borukh in Russian sources, a first-guild merchant who headed the Vadyaev trading house. Sources: The family book, photographed pages; Rybakov, “On the Buk
+2 CONC haran Jewish merchant class”, Bukharian Times no. 542 (Russian) https://www.bukhariantimes.org/wp-content/uploads/2023/06/bt-542_BukharianTimes_opt.mobil_.pdf; Doca Tours, “Golde
+2 CONC n age of Bukhara Jews: oligarchs of Kokand” https://doca-tours.com/golden-age-of-bukhara-jews-oligarchs-of-kokand/; Vavilova, “The Vadyaevs”, Letters about Tashkent, 2013 (Russian
+2 CONC ) https://mytashkent.uz/2013/08/29/vad-yaevy/
 1 FAMC @F1@
 1 FAMS @F3@
-0 @I88@ INDI
+0 @I90@ INDI
 1 NAME Malko
 1 SEX F
 1 NOTE Isaac’s wife. The name Malka is still in the family. Sources: The family book, photographed pages; Companies House, M. Abram Limited, officers https://pay.company-information.servi
 2 CONC ce.gov.uk/company/00681277/officers
 1 FAMS @F3@
-0 @I89@ INDI
+0 @I91@ INDI
 1 NAME Chaim /Vadyaev/
 1 SEX M
 1 BIRT
 2 DATE 1830
 1 DEAT
 2 DATE 1914
-1 NOTE Your 4× great-grandfather and the furthest back I can name. Born in Bukhara, he traded in dyes, moved to Kokand, founded the family trading house in 1874, and died in Jerusalem. Th
-2 CONC e book shows five children, but trees on MyHeritage and Geni give him eleven from two marriages, including a son Benaya, whose family became Vaadia. Sources: The family book, photo
-2 CONC graphed pages; Rybakov, “On the Bukharan Jewish merchant class”, Bukharian Times no. 542 (Russian) https://www.bukhariantimes.org/wp-content/uploads/2023/06/bt-542_BukharianTimes_o
-2 CONC pt.mobil_.pdf; Vavilova, “The Vadyaevs”, Letters about Tashkent, 2013 (Russian) https://mytashkent.uz/2013/08/29/vad-yaevy/; Doca Tours, “Golden age of Bukhara Jews: oligarchs of K
-2 CONC okand” https://doca-tours.com/golden-age-of-bukhara-jews-oligarchs-of-kokand/; MyHeritage search results, member trees and Geni https://www.myheritage.com/research
+1 NOTE The furthest back anyone in the tree can be named. Born in Bukhara, he traded in dyes, moved to Kokand, founded the family trading house in 1874, and died in Jerusalem. The book sh
+2 CONC ows five children, but trees on MyHeritage and Geni give him eleven from two marriages, including a son Benaya, whose family became Vaadia. Sources: The family book, photographed p
+2 CONC ages; Rybakov, “On the Bukharan Jewish merchant class”, Bukharian Times no. 542 (Russian) https://www.bukhariantimes.org/wp-content/uploads/2023/06/bt-542_BukharianTimes_opt.mobil_
+2 CONC .pdf; Vavilova, “The Vadyaevs”, Letters about Tashkent, 2013 (Russian) https://mytashkent.uz/2013/08/29/vad-yaevy/; Doca Tours, “Golden age of Bukhara Jews: oligarchs of Kokand” ht
+2 CONC tps://doca-tours.com/golden-age-of-bukhara-jews-oligarchs-of-kokand/; MyHeritage search results, member trees and Geni https://www.myheritage.com/research
 1 FAMS @F1@
-0 @I90@ INDI
+0 @I92@ INDI
 1 NAME Sara
 1 SEX F
-1 NOTE Your 4× great-grandmother. Geni gives her maiden name as Kumidi or Komedi. It also gives Chaim a second wife, so it isn’t certain which of them was Isaac’s mother, though the boo
-2 CONC k says Sara. Sources: The family book, photographed pages; MyHeritage search results, member trees and Geni https://www.myheritage.com/research
+1 NOTE Geni gives her maiden name as Kumidi or Komedi. It also gives Chaim a second wife, so it isn’t certain which of them was Isaac’s mother, though the book says Sara. Sources: The fam
+2 CONC ily book, photographed pages; MyHeritage search results, member trees and Geni https://www.myheritage.com/research
 1 FAMS @F1@
-0 @I91@ INDI
+0 @I93@ INDI
 1 NAME Biti /Vadyaeva/
 1 SEX F
 1 NOTE Married Abo Simkhaev in 1883. They had six children, one of them a pianist, Sarra. The Simkhaevs escaped to Istanbul on false papers and reached Jerusalem in 1926. Sources: The fam
 2 CONC ily book, photographed pages; Vavilova, “The Vadyaevs”, Letters about Tashkent, 2013 (Russian) https://mytashkent.uz/2013/08/29/vad-yaevy/
 1 FAMC @F1@
 1 FAMS @F2@
-0 @I92@ INDI
+0 @I94@ INDI
 1 NAME Abo /Simkhaev/
 1 SEX M
 1 BIRT
@@ -605,13 +613,13 @@
 1 NOTE Born in Kokand, owned cotton, oil and soap works in Assaka, died in Jerusalem. Found in research, not in the book. Sources: Vavilova, “The Vadyaevs”, Letters about Tashkent, 2013 (
 2 CONC Russian) https://mytashkent.uz/2013/08/29/vad-yaevy/
 1 FAMS @F2@
-0 @I93@ INDI
+0 @I95@ INDI
 1 NAME Nerio /Vadyaev/
 1 SEX M
 1 NOTE Nerye in Russian sources. A first-guild merchant in Kokand. Sources: The family book, photographed pages; Rybakov, “On the Bukharan Jewish merchant class”, Bukharian Times no. 54
 2 CONC 2 (Russian) https://www.bukhariantimes.org/wp-content/uploads/2023/06/bt-542_BukharianTimes_opt.mobil_.pdf
 1 FAMC @F1@
-0 @I94@ INDI
+0 @I96@ INDI
 1 NAME Sion /Vadyaev/
 1 SEX M
 1 BIRT
@@ -623,7 +631,7 @@
 2 CONC khariantimes.org/wp-content/uploads/2023/06/bt-542_BukharianTimes_opt.mobil_.pdf; Nosonovsky, chronology of Bukharan Jewish history, 2005 (Russian) https://berkovich-zametki.com/20
 2 CONC 05/Starina/Nomer6/MN74.htm
 1 FAMC @F1@
-0 @I95@ INDI
+0 @I97@ INDI
 1 NAME Yacob /Vadyaev/
 1 SEX M
 1 BIRT
@@ -635,25 +643,25 @@
 2 CONC g/wp-content/uploads/2023/06/bt-542_BukharianTimes_opt.mobil_.pdf; Vavilova, “The Vadyaevs”, Letters about Tashkent, 2013 (Russian) https://mytashkent.uz/2013/08/29/vad-yaevy/; Doc
 2 CONC a Tours, “Golden age of Bukhara Jews: oligarchs of Kokand” https://doca-tours.com/golden-age-of-bukhara-jews-oligarchs-of-kokand/
 1 FAMC @F1@
-0 @I96@ INDI
+0 @I98@ INDI
 1 NAME Misha /Vadyaev/
 1 SEX M
 1 NOTE The book says he bought Moscow’s Metropole Hotel in 1915. A history of Kokand’s merchants also says a Vadyaev bought it, and that the Bolsheviks confiscated it about two years late
 2 CONC r. I haven’t found it confirmed in a history of the hotel itself. Sources: The family book, photographed pages; Doca Tours, “Golden age of Bukhara Jews: oligarchs of Kokand” https:
 2 CONC //doca-tours.com/golden-age-of-bukhara-jews-oligarchs-of-kokand/
 1 FAMC @F3@
-0 @I97@ INDI
+0 @I99@ INDI
 1 NAME Sasha /Vadyaev/
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F3@
-0 @I98@ INDI
+0 @I100@ INDI
 1 NAME Gabriel /Vadyaev/
 1 SEX M
 1 DEAT
 2 DATE 1960
 1 NOTE Died in the United States. Sources: The family book, photographed pages
 1 FAMC @F3@
-0 @I99@ INDI
+0 @I101@ INDI
 1 NAME Raphael /Vadyaev/
 1 SEX M
 1 DEAT
@@ -662,339 +670,413 @@
 2 CONC t he was Isaac’s son. The family book confirms it. Sources: The family book, photographed pages; Doca Tours, “Golden age of Bukhara Jews: oligarchs of Kokand” https://doca-tours.co
 2 CONC m/golden-age-of-bukhara-jews-oligarchs-of-kokand/; Vavilova, “The Vadyaevs”, Letters about Tashkent, 2013 (Russian) https://mytashkent.uz/2013/08/29/vad-yaevy/
 1 FAMC @F3@
-0 @I100@ INDI
+0 @I102@ INDI
 1 NAME Esther /Vadyaeva/
 1 SEX F
 1 NOTE Panina’s sister. The visible page of the memoir mentions an “Aunt Esther” around the arrival in London, who may be her. Sources: The family book, photographed pages
 1 FAMC @F3@
 1 FAMS @F4@
-0 @I101@ INDI
+0 @I103@ INDI
 1 NAME Michael
 1 SEX M
 1 NOTE Esther’s husband. Surname not given. Sources: The family book, photographed pages
 1 FAMS @F4@
-0 @I102@ INDI
+0 @I104@ INDI
 1 NAME Maria
 1 SEX F
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F4@
-0 @I103@ INDI
+0 @I105@ INDI
 1 NAME Abrasha
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F4@
-0 @I104@ INDI
+0 @I106@ INDI
 1 NAME Josef
 1 SEX M
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F4@
-0 @I105@ INDI
+0 @I107@ INDI
 1 NAME Dora
 1 SEX F
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F4@
-0 @I106@ INDI
+0 @I108@ INDI
 1 NAME Matya
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F4@
-0 @I107@ INDI
+0 @I109@ INDI
 1 NAME Dan Joseph /Elbaz/
 1 SEX M
-1 NOTE Your grandfather on your mother’s side. He founded a successful forwarding firm, Dan Elbaz Transitaire. You told me he was also an underground agent for the American Joint Distribu
-2 CONC tion Committee, helping Jews emigrate to Israel in the 1950s and 60s. The Jewish Chronicle places him and Mimi in Casablanca. The years come from a Joseph Dan Elbaz in England’s de
-2 CONC ath records, who is almost certainly him. Sources: Told by Mikey; The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chro
-2 CONC nicle/colid-10148; England and Wales death records, on MyHeritage https://www.myheritage.com/research
+1 NOTE He founded a successful forwarding firm, Dan Elbaz Transitaire. Mikey says he was also an underground agent for the American Joint Distribution Committee, helping Jews emigrate t
+2 CONC o Israel in the 1950s and 60s. The Jewish Chronicle places him and Mimi in Casablanca. The years come from a Joseph Dan Elbaz in England’s death records, who is almost certainly hi
+2 CONC m. Sources: Told by Mikey; The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148; England and Wales de
+2 CONC ath records, on MyHeritage https://www.myheritage.com/research
 1 FAMC @F32@
 1 FAMS @F33@
-0 @I108@ INDI
+0 @I110@ INDI
 1 NAME Mimi /Elmosnino/
 1 SEX F
-1 NOTE Your grandmother on your mother’s side, born in Mogador, now called Essaouira. A MyHeritage tree fits her family exactly: an Elbaz born Elmosnino, with five children, five brother
-2 CONC s and sisters, and a mother born Merran. Sources: Told by Mikey; The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chron
-2 CONC icle/colid-10148; MyHeritage member trees, Farouz and Merran families https://www.myheritage.com/research
+1 NOTE Born in Mogador, now called Essaouira. A MyHeritage tree fits her family exactly: an Elbaz born Elmosnino, with five children, five brothers and sisters, and a mother born Merran
+2 CONC . Sources: Told by Mikey; The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148; MyHeritage member tre
+2 CONC es, Farouz and Merran families https://www.myheritage.com/research
 1 FAMS @F33@
-1 FAMC @F35@
-0 @I109@ INDI
+1 FAMC @F39@
+0 @I111@ INDI
 1 NAME Shlomo /Elmosnino/
 1 SEX M
 1 NOTE Mimi’s brother. A Solomon Meyer Elmosnino, 1924–2001, is in England’s death records and may be him, but that isn’t confirmed. Sources: Told by Mikey; England and Wales death record
 2 CONC s, on MyHeritage https://www.myheritage.com/research
-1 FAMC @F35@
-0 @I110@ INDI
+1 FAMC @F39@
+0 @I112@ INDI
 1 NAME Nino /Elmosnino/
 1 NOTE Mimi’s sibling. Sources: Told by Mikey
-1 FAMC @F35@
-0 @I111@ INDI
+1 FAMC @F39@
+0 @I113@ INDI
 1 NAME Chaim /Elmosnino/
 1 SEX M
 1 NOTE Mimi’s sibling. Sources: Told by Mikey
-1 FAMC @F35@
-0 @I112@ INDI
+1 FAMC @F39@
+0 @I114@ INDI
 1 NAME Lizette /Elmosnino/
 1 SEX F
 1 NOTE Mimi’s sister. Probably married an Elkaim. The matching MyHeritage tree has one sister with that name, and the others are accounted for. Sources: Told by Mikey; MyHeritage member t
 2 CONC rees, Farouz and Merran families https://www.myheritage.com/research
-1 FAMC @F35@
-0 @I113@ INDI
+1 FAMC @F39@
+0 @I115@ INDI
 1 NAME Viviane /Elmosnino/
 1 SEX F
 1 NOTE Mimi’s sister. The Jewish Chronicle names her as Viviane Elmosnino-Bohbot, wife of Albert Bohbot, of Montpellier in France. Sources: Told by Mikey; The Jewish Chronicle, family not
 2 CONC ices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148; MyHeritage member trees, Farouz and Merran families https://www.myheritage.com/
 2 CONC research
-1 FAMC @F35@
-0 @I114@ INDI
+1 FAMC @F39@
+0 @I116@ INDI
 1 NAME Avromi /Kusa/
 1 SEX M
 1 BIRT
 2 DATE 1840
-1 NOTE Your 3× great-grandfather. The book starts with his children. Several trees on MyHeritage and one on Geni name him as the father of Israel, Ribi and Yosef. Avromi is a form of Abra
-2 CONC ham, so the surname Abramov, and later Abram, very likely comes from his first name. One tree also lists his father, but the name is hidden without a subscription. Sources: MyHerit
-2 CONC age search results, member trees and Geni https://www.myheritage.com/research
+1 NOTE The book starts with his children. Several trees on MyHeritage and one on Geni name him as the father of Israel, Ribi and Yosef. Avromi is a form of Abraham, so the surname Abramov
+2 CONC , and later Abram, very likely comes from his first name. One tree also lists his father, but the name is hidden without a subscription. Sources: MyHeritage search results, membe
+2 CONC r trees and Geni https://www.myheritage.com/research
 1 FAMS @F17@
-0 @I115@ INDI
+0 @I117@ INDI
 1 NAME Unknown /Ibrahimboy/
 1 SEX F
-1 NOTE Your 3× great-grandmother. Her maiden name comes from one MyHeritage tree. Her first name is hidden there. Sources: MyHeritage search results, member trees and Geni https://www.myh
-2 CONC eritage.com/research
+1 NOTE Her maiden name comes from one MyHeritage tree. Her first name is hidden there. Sources: MyHeritage search results, member trees and Geni https://www.myheritage.com/research
 1 FAMS @F17@
-0 @I116@ INDI
+0 @I118@ INDI
 1 NAME Eli /Elbaz/
 1 SEX M
-1 NOTE Your great-grandfather, from Fez. The years come from an Eli Elbaz in the same MyHeritage tree that matches Mimi’s family. His parents are listed there too, but their names are hid
-2 CONC den without a subscription. Sources: Told by Mikey; MyHeritage member trees, Farouz and Merran families https://www.myheritage.com/research
+1 NOTE From Fez. The years come from an Eli Elbaz in the same MyHeritage tree that matches Mimi’s family. His parents are listed there too, but their names are hidden without a subscripti
+2 CONC on. Sources: Told by Mikey; MyHeritage member trees, Farouz and Merran families https://www.myheritage.com/research
 1 FAMS @F32@
-0 @I117@ INDI
+0 @I119@ INDI
 1 NAME Esther /Elbaz/
 1 SEX F
-1 NOTE Your great-grandmother, from Fez. Her maiden name isn’t known yet. Sources: Told by Mikey
+1 NOTE From Fez. Her maiden name isn’t known yet. Sources: Told by Mikey
 1 FAMS @F32@
-0 @I118@ INDI
+0 @I120@ INDI
 1 NAME Chaim /Elmosnino/
 1 SEX M
-1 NOTE Your great-grandfather, Mimi’s father. MyHeritage has a Haim Elmosnino, 1900–1985, but his family looks different, so I haven’t used his dates. Sources: Told by Mikey
-1 FAMS @F35@
-0 @I119@ INDI
+1 NOTE Mimi’s father. MyHeritage has a Haim Elmosnino, 1900–1985, but his family looks different, so I haven’t used his dates. Sources: Told by Mikey
+1 FAMS @F39@
+0 @I121@ INDI
 1 NAME Freha /Merran/
 1 SEX F
 1 BIRT
 2 DATE 1904
 1 DEAT
 2 DATE 1986
-1 NOTE Your great-grandmother, Mimi’s mother. England’s death records list her as Fanny Freha Elmosnino. The Jewish Chronicle announced her memorial stone for Sunday 22 February, which fi
-2 CONC ts 1987. Sources: Told by Mikey; MyHeritage member trees, Farouz and Merran families https://www.myheritage.com/research; England and Wales death records, on MyHeritage https://www
-2 CONC .myheritage.com/research; The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
-1 FAMC @F34@
-1 FAMS @F35@
-0 @I120@ INDI
+1 NOTE Mimi’s mother. England’s death records list her as Fanny Freha Elmosnino. The Jewish Chronicle announced her memorial stone for Sunday 22 February, which fits 1987. Sources: Told b
+2 CONC y Mikey; MyHeritage member trees, Farouz and Merran families https://www.myheritage.com/research; England and Wales death records, on MyHeritage https://www.myheritage.com/research
+2 CONC ; The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
+1 FAMC @F38@
+1 FAMS @F39@
+0 @I122@ INDI
 1 NAME Mazal /Merran/
-1 NOTE Your great-great-grandparent, and the furthest back on this side. One MyHeritage tree gives Mazal as Freha’s parent, with a brother or sister called Maklouf. It doesn’t show whethe
-2 CONC r Mazal was her mother or father. Sources: MyHeritage member trees, Farouz and Merran families https://www.myheritage.com/research
-1 FAMS @F34@
-0 @I121@ INDI
+1 NOTE The furthest back on this side. One MyHeritage tree gives Mazal as Freha’s parent, with a brother or sister called Maklouf. It doesn’t show whether Mazal was her mother or father
+2 CONC . Sources: MyHeritage member trees, Farouz and Merran families https://www.myheritage.com/research
+1 FAMS @F38@
+0 @I123@ INDI
 1 NAME Sandra /Elbaz/
 1 SEX F
-1 NOTE Your mother’s sister. The Jewish Chronicle announced her marriage to Marc Meyer. Sources: The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/co
-2 CONC llection/the-jewish-chronicle/colid-10148
+1 NOTE She married Marc Meyer, and they have two children, Eli and Leah. The Jewish Chronicle announced the marriage. Sources: The Jewish Chronicle, family notices, on MyHeritage https://
+2 CONC www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148; Told by Mikey
 1 FAMC @F33@
-0 @I122@ INDI
+1 FAMS @F34@
+0 @I124@ INDI
 1 NAME Corinne Yael /Elbaz/
 1 SEX F
-1 NOTE Your mother’s sister. The Jewish Chronicle announced her marriage to Jack Nemetnejad. Sources: The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/resear
-2 CONC ch/collection/the-jewish-chronicle/colid-10148
+1 NOTE She married Jack Nemetnejad, and they have five children, Gabrielle, Avi, Natalie, Sophie and Jojo. The Jewish Chronicle announced the marriage. Sources: The Jewish Chronicle, fami
+2 CONC ly notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148; Told by Mikey
 1 FAMC @F33@
-0 @I123@ INDI
+1 FAMS @F35@
+0 @I125@ INDI
 1 NAME Daniele Esther /Elbaz/
 1 SEX F
-1 NOTE Your mother’s sister. She shares her middle name with her grandmother Esther. The Jewish Chronicle announced her marriage to Robert Fletcher. Sources: The Jewish Chronicle, famil
-2 CONC y notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
+1 NOTE She has three children, Natasha, Emma and Olivia. She shares her middle name with her grandmother Esther. The Jewish Chronicle announced her marriage to Robert Fletcher. Sources: T
+2 CONC he Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148; Told by Mikey
 1 FAMC @F33@
-0 @I124@ INDI
+1 FAMS @F36@
+0 @I126@ INDI
 1 NAME Eric /Elbaz/
 1 SEX M
-1 NOTE Your mother’s brother. Dan and Mimi announced his barmitzvah in the Jewish Chronicle. Sources: The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/resear
-2 CONC ch/collection/the-jewish-chronicle/colid-10148
+1 NOTE He married Jane, and they have three children, Joseph, Sammy and Lucy. Dan and Mimi announced his barmitzvah in the Jewish Chronicle. Sources: The Jewish Chronicle, family notices
+2 CONC , on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148; Told by Mikey
 1 FAMC @F33@
-0 @I125@ INDI
-1 NAME Sidney /Alexander/
-1 SEX M
-1 NOTE Your great-grandfather, Judy’s father. The Jewish Chronicle calls Judy the only child of Sidney and Aimee. Sources: The Jewish Chronicle, family notices, on MyHeritage https://www.
-2 CONC myheritage.com/research/collection/the-jewish-chronicle/colid-10148
-1 FAMS @F37@
-0 @I126@ INDI
-1 NAME Aimee /Lazar/
-1 SEX F
-1 NOTE Your great-grandmother, Judy’s mother. Her death notice names Joanne, Tony and Jeremy as her grandchildren. She lived to see Tony and Patricia engaged. Sources: The Jewish Chronicl
-2 CONC e, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
-1 FAMC @F36@
 1 FAMS @F37@
 0 @I127@ INDI
+1 NAME Marc /Meyer/
+1 NOTE Married Sandra. The Jewish Chronicle spells the name Marc. Sources: Told by Mikey; The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collectio
+2 CONC n/the-jewish-chronicle/colid-10148
+1 FAMS @F34@
+0 @I128@ INDI
+1 NAME Eli /Meyer/
+1 NOTE Child of Sandra and Marc. Sources: Told by Mikey
+1 FAMC @F34@
+0 @I129@ INDI
+1 NAME Leah /Meyer/
+1 NOTE Child of Sandra and Marc. Sources: Told by Mikey
+1 FAMC @F34@
+0 @I130@ INDI
+1 NAME Jack /Nemetnejad/
+1 NOTE Married Corinne. Sources: Told by Mikey; The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
+1 FAMS @F35@
+0 @I131@ INDI
+1 NAME Gabrielle /Nemetnejad/
+1 NOTE Child of Corinne and Jack. Sources: Told by Mikey
+1 FAMC @F35@
+0 @I132@ INDI
+1 NAME Avi /Nemetnejad/
+1 NOTE Child of Corinne and Jack. Sources: Told by Mikey
+1 FAMC @F35@
+0 @I133@ INDI
+1 NAME Natalie /Nemetnejad/
+1 NOTE Child of Corinne and Jack. Sources: Told by Mikey
+1 FAMC @F35@
+0 @I134@ INDI
+1 NAME Sophie /Nemetnejad/
+1 NOTE Child of Corinne and Jack. Sources: Told by Mikey
+1 FAMC @F35@
+0 @I135@ INDI
+1 NAME Jojo /Nemetnejad/
+1 NOTE Child of Corinne and Jack. Sources: Told by Mikey
+1 FAMC @F35@
+0 @I136@ INDI
+1 NAME Robert /Fletcher/
+1 NOTE Married Daniele. Sources: The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
+1 FAMS @F36@
+0 @I137@ INDI
+1 NAME Natasha /Fletcher/
+1 NOTE Child of Daniele and Robert. Sources: Told by Mikey
+1 FAMC @F36@
+0 @I138@ INDI
+1 NAME Emma /Fletcher/
+1 NOTE Child of Daniele and Robert. Sources: Told by Mikey
+1 FAMC @F36@
+0 @I139@ INDI
+1 NAME Olivia /Fletcher/
+1 NOTE Child of Daniele and Robert. Sources: Told by Mikey
+1 FAMC @F36@
+0 @I140@ INDI
+1 NAME Jane /Elbaz/
+1 NOTE Married Eric. Her surname before she married isn’t recorded here yet. Sources: Told by Mikey
+1 FAMS @F37@
+0 @I141@ INDI
+1 NAME Joseph /Elbaz/
+1 NOTE Child of Eric and Jane. Sources: Told by Mikey
+1 FAMC @F37@
+0 @I142@ INDI
+1 NAME Sammy /Elbaz/
+1 NOTE Child of Eric and Jane. Sources: Told by Mikey
+1 FAMC @F37@
+0 @I143@ INDI
+1 NAME Lucy /Elbaz/
+1 NOTE Child of Eric and Jane. Sources: Told by Mikey
+1 FAMC @F37@
+0 @I144@ INDI
+1 NAME Sidney /Alexander/
+1 SEX M
+1 NOTE Judy’s father. The Jewish Chronicle calls Judy the only child of Sidney and Aimee. Sources: The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/
+2 CONC collection/the-jewish-chronicle/colid-10148
+1 FAMS @F41@
+0 @I145@ INDI
+1 NAME Aimee /Lazar/
+1 SEX F
+1 NOTE Judy’s mother. Her death notice names Joanne, Tony and Jeremy as her grandchildren. She lived to see Tony and Patricia engaged. Sources: The Jewish Chronicle, family notices, on My
+2 CONC Heritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
+1 FAMC @F40@
+1 FAMS @F41@
+0 @I146@ INDI
 1 NAME Millie /Lazar/
 1 SEX F
-1 NOTE Your great-great-grandmother, Aimee’s mother. She is named in a Jewish Chronicle notice, and Aimee had a brother, Roger. Sources: The Jewish Chronicle, family notices, on MyHeritag
-2 CONC e https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
-1 FAMS @F36@
+1 NOTE Aimee’s mother. She is named in a Jewish Chronicle notice, and Aimee had a brother, Roger. Sources: The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/r
+2 CONC esearch/collection/the-jewish-chronicle/colid-10148
+1 FAMS @F40@
 0 @F1@ FAM
-1 HUSB @I89@
-1 WIFE @I90@
-1 CHIL @I91@
+1 HUSB @I91@
+1 WIFE @I92@
 1 CHIL @I93@
-1 CHIL @I94@
 1 CHIL @I95@
-1 CHIL @I87@
-0 @F2@ FAM
-1 HUSB @I92@
-1 WIFE @I91@
-0 @F3@ FAM
-1 HUSB @I87@
-1 WIFE @I88@
 1 CHIL @I96@
 1 CHIL @I97@
+1 CHIL @I89@
+0 @F2@ FAM
+1 HUSB @I94@
+1 WIFE @I93@
+0 @F3@ FAM
+1 HUSB @I89@
+1 WIFE @I90@
 1 CHIL @I98@
 1 CHIL @I99@
 1 CHIL @I100@
-1 CHIL @I64@
-0 @F4@ FAM
-1 HUSB @I101@
-1 WIFE @I100@
+1 CHIL @I101@
 1 CHIL @I102@
-1 CHIL @I103@
+1 CHIL @I66@
+0 @F4@ FAM
+1 HUSB @I103@
+1 WIFE @I102@
 1 CHIL @I104@
 1 CHIL @I105@
 1 CHIL @I106@
+1 CHIL @I107@
+1 CHIL @I108@
 0 @F5@ FAM
-1 HUSB @I59@
-1 CHIL @I63@
-1 CHIL @I62@
-0 @F6@ FAM
-1 HUSB @I59@
-1 WIFE @I60@
-0 @F7@ FAM
-1 HUSB @I59@
-1 WIFE @I61@
-0 @F8@ FAM
-1 HUSB @I63@
-1 WIFE @I64@
-1 CHIL @I19@
+1 HUSB @I61@
 1 CHIL @I65@
-1 CHIL @I68@
-1 CHIL @I72@
-1 CHIL @I77@
-0 @F9@ FAM
+1 CHIL @I64@
+0 @F6@ FAM
+1 HUSB @I61@
+1 WIFE @I62@
+0 @F7@ FAM
+1 HUSB @I61@
+1 WIFE @I63@
+0 @F8@ FAM
 1 HUSB @I65@
 1 WIFE @I66@
+1 CHIL @I21@
 1 CHIL @I67@
-0 @F10@ FAM
+1 CHIL @I70@
+1 CHIL @I74@
+1 CHIL @I79@
+0 @F9@ FAM
+1 HUSB @I67@
 1 WIFE @I68@
 1 CHIL @I69@
-0 @F11@ FAM
-1 HUSB @I69@
+0 @F10@ FAM
 1 WIFE @I70@
 1 CHIL @I71@
+0 @F11@ FAM
+1 HUSB @I71@
+1 WIFE @I72@
+1 CHIL @I73@
 0 @F12@ FAM
-1 HUSB @I72@
-1 WIFE @I73@
-1 CHIL @I74@
-0 @F13@ FAM
 1 HUSB @I74@
 1 WIFE @I75@
 1 CHIL @I76@
+0 @F13@ FAM
+1 HUSB @I76@
+1 WIFE @I77@
+1 CHIL @I78@
 0 @F14@ FAM
-1 HUSB @I77@
-1 WIFE @I78@
-1 CHIL @I79@
-1 CHIL @I83@
-0 @F15@ FAM
 1 HUSB @I79@
 1 WIFE @I80@
 1 CHIL @I81@
-1 CHIL @I82@
-0 @F16@ FAM
-1 HUSB @I84@
-1 WIFE @I83@
 1 CHIL @I85@
-1 CHIL @I86@
+0 @F15@ FAM
+1 HUSB @I81@
+1 WIFE @I82@
+1 CHIL @I83@
+1 CHIL @I84@
+0 @F16@ FAM
+1 HUSB @I86@
+1 WIFE @I85@
+1 CHIL @I87@
+1 CHIL @I88@
 0 @F17@ FAM
-1 HUSB @I114@
-1 WIFE @I115@
-1 CHIL @I20@
+1 HUSB @I116@
+1 WIFE @I117@
 1 CHIL @I22@
 1 CHIL @I24@
+1 CHIL @I26@
 0 @F18@ FAM
+1 HUSB @I24@
+1 WIFE @I25@
+0 @F19@ FAM
 1 HUSB @I22@
 1 WIFE @I23@
-0 @F19@ FAM
-1 HUSB @I20@
-1 WIFE @I21@
-1 CHIL @I25@
 1 CHIL @I27@
-1 CHIL @I33@
-1 CHIL @I18@
-1 CHIL @I46@
-1 CHIL @I53@
-1 CHIL @I58@
-0 @F20@ FAM
-1 HUSB @I25@
-1 WIFE @I26@
-0 @F21@ FAM
-1 HUSB @I28@
-1 WIFE @I27@
 1 CHIL @I29@
-1 CHIL @I30@
+1 CHIL @I35@
+1 CHIL @I20@
+1 CHIL @I48@
+1 CHIL @I55@
+1 CHIL @I60@
+0 @F20@ FAM
+1 HUSB @I27@
+1 WIFE @I28@
+0 @F21@ FAM
+1 HUSB @I30@
+1 WIFE @I29@
 1 CHIL @I31@
 1 CHIL @I32@
+1 CHIL @I33@
+1 CHIL @I34@
 0 @F22@ FAM
-1 HUSB @I34@
-1 WIFE @I33@
-1 CHIL @I35@
-1 CHIL @I37@
-1 CHIL @I38@
-1 CHIL @I39@
-1 CHIL @I40@
-0 @F23@ FAM
 1 HUSB @I36@
 1 WIFE @I35@
+1 CHIL @I37@
+1 CHIL @I39@
+1 CHIL @I40@
+1 CHIL @I41@
 1 CHIL @I42@
-1 CHIL @I43@
-0 @F24@ FAM
-1 HUSB @I41@
-1 WIFE @I40@
+0 @F23@ FAM
+1 HUSB @I38@
+1 WIFE @I37@
 1 CHIL @I44@
 1 CHIL @I45@
+0 @F24@ FAM
+1 HUSB @I43@
+1 WIFE @I42@
+1 CHIL @I46@
+1 CHIL @I47@
 0 @F25@ FAM
-1 HUSB @I47@
-1 WIFE @I46@
-1 CHIL @I48@
-1 CHIL @I49@
+1 HUSB @I49@
+1 WIFE @I48@
 1 CHIL @I50@
 1 CHIL @I51@
 1 CHIL @I52@
+1 CHIL @I53@
+1 CHIL @I54@
 0 @F26@ FAM
-1 HUSB @I54@
-1 WIFE @I53@
-1 CHIL @I55@
-1 CHIL @I56@
+1 HUSB @I56@
+1 WIFE @I55@
 1 CHIL @I57@
+1 CHIL @I58@
+1 CHIL @I59@
 0 @F27@ FAM
-1 HUSB @I18@
-1 WIFE @I19@
-1 CHIL @I10@
+1 HUSB @I20@
+1 WIFE @I21@
 1 CHIL @I12@
-1 CHIL @I13@
+1 CHIL @I14@
+1 CHIL @I15@
 0 @F28@ FAM
-1 HUSB @I10@
-1 WIFE @I11@
+1 HUSB @I12@
+1 WIFE @I13@
 1 CHIL @I7@
 1 CHIL @I5@
-1 CHIL @I9@
+1 CHIL @I8@
 0 @F29@ FAM
-1 HUSB @I7@
+1 HUSB @I9@
 1 WIFE @I8@
+1 CHIL @I10@
+1 CHIL @I11@
 0 @F30@ FAM
-1 HUSB @I13@
-1 WIFE @I14@
-1 CHIL @I15@
-1 CHIL @I16@
+1 HUSB @I15@
+1 WIFE @I16@
 1 CHIL @I17@
+1 CHIL @I18@
+1 CHIL @I19@
 0 @F31@ FAM
 1 HUSB @I5@
 1 WIFE @I6@
@@ -1003,34 +1085,59 @@
 1 CHIL @I3@
 1 CHIL @I4@
 0 @F32@ FAM
-1 HUSB @I116@
-1 WIFE @I117@
-1 CHIL @I107@
-0 @F33@ FAM
-1 HUSB @I107@
-1 WIFE @I108@
-1 CHIL @I6@
-1 CHIL @I121@
-1 CHIL @I122@
-1 CHIL @I123@
-1 CHIL @I124@
-0 @F34@ FAM
-1 HUSB @I120@
-1 CHIL @I119@
-0 @F35@ FAM
 1 HUSB @I118@
 1 WIFE @I119@
-1 CHIL @I108@
 1 CHIL @I109@
+0 @F33@ FAM
+1 HUSB @I109@
+1 WIFE @I110@
+1 CHIL @I6@
+1 CHIL @I123@
+1 CHIL @I124@
+1 CHIL @I125@
+1 CHIL @I126@
+0 @F34@ FAM
+1 HUSB @I127@
+1 WIFE @I123@
+1 CHIL @I128@
+1 CHIL @I129@
+0 @F35@ FAM
+1 HUSB @I130@
+1 WIFE @I124@
+1 CHIL @I131@
+1 CHIL @I132@
+1 CHIL @I133@
+1 CHIL @I134@
+1 CHIL @I135@
+0 @F36@ FAM
+1 HUSB @I136@
+1 WIFE @I125@
+1 CHIL @I137@
+1 CHIL @I138@
+1 CHIL @I139@
+0 @F37@ FAM
+1 HUSB @I126@
+1 WIFE @I140@
+1 CHIL @I141@
+1 CHIL @I142@
+1 CHIL @I143@
+0 @F38@ FAM
+1 HUSB @I122@
+1 CHIL @I121@
+0 @F39@ FAM
+1 HUSB @I120@
+1 WIFE @I121@
 1 CHIL @I110@
 1 CHIL @I111@
 1 CHIL @I112@
 1 CHIL @I113@
-0 @F36@ FAM
-1 HUSB @I127@
-1 CHIL @I126@
-0 @F37@ FAM
-1 HUSB @I125@
-1 WIFE @I126@
-1 CHIL @I11@
+1 CHIL @I114@
+1 CHIL @I115@
+0 @F40@ FAM
+1 HUSB @I146@
+1 CHIL @I145@
+0 @F41@ FAM
+1 HUSB @I144@
+1 WIFE @I145@
+1 CHIL @I13@
 0 TRLR

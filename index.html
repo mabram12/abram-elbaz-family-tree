@@ -2,7 +2,7 @@
 <meta name="claude:search" content="An interactive family tree and family history for the Abram and Elbaz families, from Bukhara, Kokand, Fez, Mogador and Casablanca to London. One connected chart shows all seven generations. Tap a person to read their story and sources, search by name, switch between family branches, and open the sources and links behind it. Crimson and blue page with old portraits, a journey timeline and open questions. Also called a genealogy, ancestry chart or pedigree.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Alegreya:wght@600;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#1c0a12);--ink:light-dark(#2a0d18,#fbeaf0);--mute:light-dark(#6d4a57,#d0a9b7);--red:light-dark(#9c1238,#ff7d9c);--blue:light-dark(#1f3fb5,#9db2ff);--tint:light-dark(#fbeaf0,#32131f);--btint:light-dark(#e9eeff,#18204a);--line:light-dark(#d3a3b3,#7a4356);--gold:#ffc93c}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1c0a12);--ink:light-dark(#2a0d18,#fbeaf0);--mute:light-dark(#6d4a57,#d0a9b7);--red:light-dark(#9c1238,#ff7d9c);--blue:light-dark(#1f3fb5,#9db2ff);--tint:light-dark(#fbeaf0,#32131f);--btint:light-dark(#e9eeff,#18204a);--line:light-dark(#d3a3b3,#7a4356);--gold:#ffc93c;--hi:light-dark(#f08c00,#ffc93c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
@@ -19,12 +19,15 @@ button,input{font:inherit;min-height:44px;border-radius:6px;border:1.5px solid v
 input{font-size:16px;flex:1 1 200px}[aria-pressed=true]{background:var(--red);color:var(--bg)}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .tree{overflow:auto;max-height:78vh;border:1.5px solid var(--line);border-radius:8px;padding:20px}
-.tree.all{padding:0;margin-inline:min(0px,3vw - max(5vw,16px,50vw - 620px));touch-action:pan-x pan-y;cursor:grab}.tree.all.drag{cursor:grabbing;user-select:none}
+.tree.all{padding:0;height:78vh;max-height:none;margin-inline:min(0px,3vw - max(5vw,16px,50vw - 620px));touch-action:pan-x pan-y;cursor:grab}.tree.all.drag{cursor:grabbing;user-select:none}
 .sz{position:relative;overflow:clip}.ch{position:absolute;left:0;top:0;transform-origin:0 0}.ch svg{position:absolute;left:0;top:0;fill:none;stroke:var(--line);stroke-width:2}
 .gls{position:absolute;left:0;top:0}.gls b{position:absolute;left:0;width:98px;font-size:14px;line-height:15px;padding:2px 0 0 10px;color:var(--mute)}
-.ch .halo{stroke:var(--bg);stroke-width:12}.ch .d{stroke:#9c1238;stroke-width:4.5}.ch .d.m{stroke:#1f3fb5}.ch .j{stroke:#9c1238}.ch .j.m{stroke:#1f3fb5}.ch .q{stroke-dasharray:7 6}
-.u{position:absolute;left:0;top:0;display:flex;gap:24px;align-items:flex-start}.col{width:126px;display:flex;flex-direction:column;gap:2px}
-.ch .p{flex-direction:column;justify-content:center;text-align:center;gap:5px;margin:0;padding:6px 5px;min-height:36px;font-size:16px;overflow-wrap:anywhere}.ch .p.l{min-height:58px;font-weight:500}.ch .p img{width:66px;height:66px;margin-top:3px}
+.ch .halo{stroke:var(--bg);stroke-width:12}.ch .d{stroke:#9c1238;stroke-width:4.5}.ch .d.m{stroke:#1f3fb5}.ch .j.l{stroke:#9c1238}.ch .j.l.m{stroke:#1f3fb5}.ch .q{stroke-dasharray:7 6}
+.u{position:absolute;left:0;top:0;display:flex;gap:24px;align-items:flex-start}.u[hidden],.f[hidden]{display:none}.mv .u,.mv .f{transition:transform .4s ease}
+.f{position:absolute;left:0;top:0;width:28px;min-width:28px;height:28px;min-height:0;padding:0;border-radius:14px;border:2px solid #9c1238;color:var(--ink);font-size:15px;line-height:1;font-weight:700;z-index:1}.f::after{content:"";position:absolute;inset:-9px}.f.m{border-color:#1f3fb5}.f[aria-expanded=false]{background:#9c1238;color:#fff;width:42px;margin-left:-7px}.f.m[aria-expanded=false]{background:#1f3fb5}.f:hover{outline:3px solid var(--gold)}
+.pick .p:not(.on){opacity:.25}.pick svg path{opacity:.35}.pick svg .hi path,.pick svg .halo{opacity:1}.ch .p{transition:opacity .25s,box-shadow .15s}.ch .p:hover{box-shadow:0 0 0 3px var(--gold)}.ch .p.way{box-shadow:0 0 0 3px var(--hi)}.ch .p.hit{outline:0;box-shadow:0 0 0 6px var(--hi)}.ch .hi{stroke:var(--hi);stroke-width:7;stroke-linejoin:round}
+.kin{font-weight:700;font-size:19px;line-height:1.25;color:var(--red);margin-bottom:8px}.acts{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.ch .p{width:126px;flex:none;flex-direction:column;justify-content:center;text-align:center;gap:5px;margin:0;padding:6px 5px;min-height:58px;font-size:16px;overflow-wrap:anywhere}.ch .p.l{font-weight:500}.ch .p img{width:66px;height:66px;margin-top:3px}
 .ch .p.sp{background:var(--bg);box-shadow:inset 0 0 0 1.5px var(--line)}.ch .p.sp.un{outline:2px dashed var(--mute);outline-offset:-2px;box-shadow:none}
 .gls b[hidden]{display:none}.key{margin-top:12px;display:flex;flex-wrap:wrap;gap:4px 22px;font-size:15px}.key i{display:inline-block;width:26px;height:14px;border-radius:3px;vertical-align:-1px;margin-right:7px}.key[hidden],#zoom[hidden]{display:none}
 .tree ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;justify-content:center}
@@ -49,13 +52,13 @@ input{font-size:16px;flex:1 1 200px}[aria-pressed=true]{background:var(--red);co
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:28px 44px}.blue{background:#1f3fb5;color:#fff}
 .ask li{margin-bottom:10px;max-width:72ch}cite{font-style:normal;font-size:15px;color:var(--mute)}.blue cite{color:#dfe6ff}
 .src h3{margin:30px 0 4px;color:var(--red)}.src h3:first-child{margin-top:0}.src article{padding:14px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:4px 32px}.src h3+article{border-top:0}.src article>a{color:var(--blue)}.src article>a,.src article>b{font-weight:700;overflow-wrap:anywhere}.src p{margin:0}.src .who{display:flex;flex-wrap:wrap;gap:0 14px;font-size:15px;grid-column:1/-1;align-items:center}.src .who .link{min-height:44px}.src .who span{color:var(--mute)}
-@media(max-width:760px){#bar a{flex-grow:1}.src article{grid-template-columns:minmax(0,1fr)}.trip{grid-template-columns:minmax(0,1fr)}.hd{grid-template-columns:minmax(0,1fr)}.hd>div:first-child{padding-bottom:0}.pics img{aspect-ratio:1}.cp{width:138px}.tree{padding:12px}.p{padding:5px 7px;gap:6px}.p img{width:30px;height:30px}.tree li{padding-left:14px}.tree li li::before{width:14px}.has>.cp{margin-right:14px}.has>.cp::after{width:14px}}
+@media(max-width:760px){#zoom{gap:6px}#zoom button{padding:6px 8px;font-size:15px;min-width:34px}.wh #card{left:0;right:0;bottom:0;width:auto;max-height:44vh;border-width:2px 0 0;border-radius:14px 14px 0 0}#bar a{flex-grow:1}.src article{grid-template-columns:minmax(0,1fr)}.trip{grid-template-columns:minmax(0,1fr)}.hd{grid-template-columns:minmax(0,1fr)}.hd>div:first-child{padding-bottom:0}.pics img{aspect-ratio:1}.cp{width:138px}.tree{padding:12px}.p{padding:5px 7px;gap:6px}.p img{width:30px;height:30px}.tree li{padding-left:14px}.tree li li::before{width:14px}.has>.cp{margin-right:14px}.has>.cp::after{width:14px}}
 </style></head><body>
 <nav id="bar" aria-label="Page"><a href="#tree">Family tree</a><a href="#story">History</a><a href="#sources">Sources and links</a></nav>
 <header><div class="hd"><div><h1>The Abram and Elbaz family tree</h1><p>Seven generations, from Mikey, Deborah, Josh and Katie back to Chaim Vadyaev, born in Bukhara in 1830. His sons became the cotton magnates of Kokand. Revolution scattered them to London, Paris, Jerusalem and America.</p><p>On the other side, the Elbaz family of Fez and the Elmosninos of Mogador. Dan Joseph Elbaz ran a forwarding business in Morocco and secretly helped Jews leave for Israel.</p></div>
 <div class="pics"><figure><figcaption>Sara and Israel Abramov, Mikey’s great-great-grandparents</figcaption><img src="img/sara-israel.jpg" alt="Sara and Israel Abramov seated in traditional Bukharan robes"></figure><figure><figcaption>Panina Vadyaeva and Yacob Kalendarev, engaged in 1905</figcaption><img src="img/engagement.jpg" alt="Panina and Yacob standing arm in arm in a studio portrait"></figure></div></div></header>
-<section id="tree"><h2>The tree</h2><p>Tap anyone for their story and where it came from. Solid colour marks Mikey’s direct ancestors. Crimson is Mikey’s father’s side, blue Mikey’s mother’s side.</p>
-<nav id="tabs"></nav><nav><input id="q" type="search" placeholder="Find a person" aria-label="Find a person" list="names"><datalist id="names"></datalist></nav><p id="cap" aria-live="polite"></p><nav id="zoom" aria-label="Zoom"><button data-z="fit">Show all</button><button data-z="me">Find Mikey</button><button data-z="out" aria-label="Zoom out">−</button><button data-z="in" aria-label="Zoom in">+</button></nav><div class="tree" id="t" tabindex="0" aria-label="Family tree, scrolls in both directions"></div><p class="key" id="key"><span><i style="background:#9c1238"></i>Mikey’s father’s line</span><span><i style="background:#1f3fb5"></i>Mikey’s mother’s line</span><span><i style="background:var(--tint)"></i>Other relatives</span><span><i style="box-shadow:inset 0 0 0 1.5px var(--line)"></i>Married in</span><span><i style="height:0;border-top:2px dashed var(--mute);border-radius:0;vertical-align:4px"></i>Link not certain</span></p></section>
+<section id="tree"><h2>The tree</h2><p>Pick anyone to see how they’re related to Mikey, their story, and where it came from. Solid colour marks Mikey’s direct ancestors. Crimson is Mikey’s father’s side, blue Mikey’s mother’s side.</p>
+<nav id="tabs"></nav><nav><input id="q" type="search" placeholder="Find a person" aria-label="Find a person" list="names"><datalist id="names"></datalist></nav><p id="cap" aria-live="polite"></p><nav id="zoom" aria-label="Zoom"><button data-z="fit">Show all</button><button data-z="me">Find Mikey</button><button data-z="fold">Close branches</button><button data-z="out" aria-label="Zoom out">−</button><button data-z="in" aria-label="Zoom in">+</button></nav><div class="tree" id="t" tabindex="0" aria-label="Family tree, scrolls in both directions"></div><p class="key" id="key"><span><i style="background:#9c1238"></i>Mikey’s father’s line</span><span><i style="background:#1f3fb5"></i>Mikey’s mother’s line</span><span><i style="background:var(--tint)"></i>Other relatives</span><span><i style="box-shadow:inset 0 0 0 1.5px var(--line)"></i>Married in</span><span><i style="height:0;border-top:2px dashed var(--mute);border-radius:0;vertical-align:4px"></i>Link not certain</span></p></section>
 <section class="red" id="story"><h2>What happened to the family</h2><div class="steps" id="st"></div>
 <div class="gal"><figure><img src="img/panina-1916.jpg" alt=""><figcaption>Panina Kalendarova, 1916</figcaption></figure><figure><img src="img/yacob-before.jpg" alt=""><figcaption>Yacob Kalendarev, before 1917</figcaption></figure><figure><img src="img/yacob-after.jpg" alt=""><figcaption>Yacob Kalendarev, after 1917</figcaption></figure><figure><img src="img/yaffa-misha.jpg" alt=""><figcaption>Yaffa and Misha just after their marriage</figcaption></figure><figure><img src="img/misha-1931.jpg" alt=""><figcaption>Misha, 1931</figcaption></figure></div></section>
 <section><h2>Yaffa and Michael’s journey, Kokand to London</h2><p>Yaffa was 23 and her son Michael was three when they set out. They were part of a wider flight: about 4,000 Bukharan Jews, roughly one in ten, left Soviet Central Asia in these years. <cite id="c1"></cite></p><div class="trip"><img src="img/journey.jpg" alt="Printed map of the route from Kokand to London, 1932 to 1936"><ol id="tr"></ol></div></section>
@@ -75,7 +78,7 @@ input{font-size:16px;flex:1 1 200px}[aria-pressed=true]{background:var(--red);co
 <li><b>The book’s title page.</b> It is a printed memoir, but I couldn’t identify it from the photographed pages. Its text will hold far more than the charts.</li>
 <li><b>Names hidden on MyHeritage.</b> These are Eli Elbaz’s parents, Avromi Kusa’s father and Chaim Vadyaev’s parents. They need a subscription, or the people who own those trees could simply tell you.</li>
 <li><b>Yacob Kalendarev’s arrest file.</b> It would settle when and where he was shot, and why.</li></ol>
-<h2 style="margin-top:44px">How sure is this?</h2><p>Names and relationships come from Mikey and from the family book. Research only added to people already there, with these exceptions: Abo Simkhaev, Avromi Kusa and his wife, Judy’s parents and grandmother, Patricia’s brother and sisters, and Freha’s parent Mazal. MyHeritage and Geni details come from trees built by its members, so treat them as good leads rather than records. The Jewish Chronicle notices name the family directly, so the people in them are solid. Dan’s and Eli’s years are matches by name, so they are marked “probably”. The link to the famous Vadyaevs is strong, because the book and Russian histories agree on Chaim, all five of his children, and Raphael’s shooting in 1919. Sources disagree about how many factories the family owned and exactly when each brother left.</p></section>
+<h2 style="margin-top:44px">How sure is this?</h2><p>Names and relationships come from Mikey and from the family book. Research only added to people already there, with these exceptions: Abo Simkhaev, Avromi Kusa and his wife, Judy’s parents and grandmother, Daniele’s husband Robert, and Freha’s parent Mazal. MyHeritage and Geni details come from trees built by its members, so treat them as good leads rather than records. The Jewish Chronicle notices name the family directly, so the people in them are solid. Dan’s and Eli’s years are matches by name, so they are marked “probably”. The link to the famous Vadyaevs is strong, because the book and Russian histories agree on Chaim, all five of his children, and Raphael’s shooting in 1919. Sources disagree about how many factories the family owned and exactly when each brother left.</p></section>
 <section class="red" id="sources"><h2>Sources and links</h2><p>Where everything on this page comes from. Tap a blue title to open the source, or a name to see that person in the tree.</p><div class="src" id="srcs"></div></section>
 <aside id="card" hidden aria-live="polite"></aside>
 <script src="data.js"></script><script src="chart.js"></script><script>
@@ -103,10 +106,17 @@ vadyaev:['Vadyaev','Chaim and Sara’s descendants, the Kokand cotton merchants.
 kalendarev:['Kalendarev','Joseph Shalom’s descendants.',()=>down('josephs')],
 morocco:['Elbaz and Elmosnino','Mikey’s mother’s side, from Fez, Mogador and Casablanca. Dan’s family is first, then Mimi’s.',()=>down('eli')+down('mazalm','mimi')],
 alexander:['Alexander and Lazar','The family of Mikey’s grandmother Judy.',()=>down('millie','judy')]};
-let C=null;const small=()=>$('t').clientWidth<760,home=()=>{C.scale(small()?.72:.85);C.centre('tony','mikey',.84)};
-const show=k=>{const w=k==='all';$('tabs').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.k===k));
- $('t').classList.toggle('all',w);$('t').style.height='';$('zoom').hidden=$('key').hidden=!w;$('cap').textContent=w?'Everyone in one chart, with the oldest generation at the top and Mikey’s at the bottom. '+(small()?'Pinch to zoom and drag to move.':'Drag to move, and use the buttons to zoom.'):T[k][1];C=null;
- if(w){C=familyChart($('t'),{line,mum,face});const v=innerHeight*.78;$('t').style.height=(small()?v:Math.min(v,Math.max(420,C.size[1]*$('t').clientWidth/C.size[0]+4)))+'px';if(small())home();else C.fit();return}
+// C is the whole-family chart while it is showing. me is the person everyone else is related to
+let C=null,me='mikey';const small=()=>$('t').clientWidth<760;
+const home=()=>{close();if(me==='mikey')C.centre('tony','mikey',.82,small()?.72:.85);else goto(me)};
+const cap=()=>{$('cap').innerHTML=me==='mikey'?`Everyone in one chart, oldest generation at the top. ${small()?'Drag to move and pinch to zoom.':'Drag to move, and use + and − to zoom.'} The round buttons open and close a branch.`:`Showing how everyone is related to ${first(me)}. <button class="link" data-me="mikey">Go back to Mikey</button>`;
+ $('zoom').querySelector('[data-z=me]').textContent='Find '+first(me)};
+const folds=()=>{$('zoom').querySelector('[data-z=fold]').textContent=C.folded?'Open branches':'Close branches';if(picked&&!C.has(picked))close()};
+let picked=null;const close=()=>{picked=null;$('card').hidden=true;C?.clear()};
+const show=k=>{const w=k==='all';close();$('tabs').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.k===k));
+ $('t').classList.toggle('all',w);document.body.classList.toggle('wh',w);$('zoom').hidden=$('key').hidden=!w;C=null;
+ if(w){cap();C=familyChart($('t'),{line,mum,face,onfold:()=>folds()});folds();home();return}
+ $('cap').textContent=T[k][1];
  $('t').innerHTML=`<ul>${T[k][2]()}</ul>`;
  const r=$('t').querySelector('.p');$('t').scrollLeft=0;$('t').scrollTop=0;const rr=r.getBoundingClientRect(),tr=$('t').getBoundingClientRect();$('t').scrollTop=rr.top-tr.top-tr.height/2+30};
 $('tabs').innerHTML=Object.keys(T).map(k=>`<button data-k="${k}">${T[k][0]}</button>`).join('');
@@ -114,11 +124,18 @@ $('tabs').onclick=e=>{const x=e.target.closest('button');if(x)show(x.dataset.k)}
 const s=k=>SRC[k][1]?`<a href="${SRC[k][1]}">${SRC[k][0]}</a>`:SRC[k][0];
 const lk=a=>a.map(i=>`<button class="link" data-p="${i}">${P[i][0]}</button>`).join('<br>');
 const card=i=>{const p=P[i],rows=[['Parents',par(i)],['Partner',partners(i)],['Children',kids(i)]].filter(r=>r[1].length);
- $('card').innerHTML=`<button id="x" aria-label="Close">Close</button><h3>${p[0]}</h3>${p[2]?`<p>${p[2]}</p>`:''}${p[5]?`<img src="img/${p[5]}.jpg" alt="Portrait of ${p[0]}">`:''}${p[3]?`<p>${p[3]}</p>`:''}<dl>${rows.map(r=>`<dt>${r[0]}</dt><dd>${lk(r[1])}</dd>`).join('')}</dl><ul aria-label="Sources"><li class="lab">Sources</li>${p[4].split(' ').map(k=>`<li>${s(k)}</li>`).join('')}<li><a href="#sources">See all sources and links</a></li></ul>`;$('card').hidden=false;$('card').scrollTop=0};
-const goto=i=>{if(C&&C.s<.7)C.scale(.8);if(!$('t').querySelector(`[data-p=${i}]`)){const k=Object.keys(T).find(k=>T[k][2]().includes(`data-p="${i}"`));if(k)show(k)}
- $('t').querySelectorAll('.hit').forEach(x=>x.classList.remove('hit'));const n=$('t').querySelector(`[data-p=${i}]`);if(n){n.classList.add('hit');const r=n.getBoundingClientRect(),t=$('t').getBoundingClientRect();$('t').scrollBy(r.left-t.left-t.width/3,r.top-t.top-(innerWidth<760?60:t.height/2))}card(i)};
-document.addEventListener('click',e=>{if(e.target.id==='x'){$('card').hidden=true;return}const x=e.target.closest('[data-p]');if(x){if(x.closest('#sources'))$('tabs').scrollIntoView();goto(x.dataset.p)}});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')$('card').hidden=true});
+ $('card').innerHTML=`<button id="x" aria-label="Close">Close</button><h3>${p[0]}</h3>${p[2]?`<p>${p[2]}</p>`:''}${i===me?'':`<p class="kin">${kinship(me,i)}</p>`}${p[5]?`<img src="img/${p[5]}.jpg" alt="Portrait of ${p[0]}">`:''}${p[3]?`<p>${p[3]}</p>`:''}<dl>${rows.map(r=>`<dt>${r[0]}</dt><dd>${lk(r[1])}</dd>`).join('')}</dl><div class="acts">${i===me?'':`<button data-me="${i}">Relate everyone to ${first(i)}</button>`}${/github\.io$/.test(location.hostname)?`<button data-share="${i}">Share ${first(i)}</button>`:''}</div><ul aria-label="Sources"><li class="lab">Sources</li>${p[4].split(' ').map(k=>`<li>${s(k)}</li>`).join('')}<li><a href="#sources">See all sources and links</a></li></ul>`;$('card').hidden=false;$('card').scrollTop=0};
+const goto=i=>{if(!C&&!$('t').querySelector(`[data-p=${i}]`)){const k=Object.keys(T).find(k=>k!=='all'&&T[k][2]().includes(`data-p="${i}"`));if(k)show(k)}
+ picked=i;card(i);try{history.replaceState(null,'','#'+i)}catch{}
+ if(C){const s=small();let r=$('t').getBoundingClientRect();if(s&&(r.top<40||r.top>innerHeight*.35)){$('zoom').scrollIntoView();r=$('t').getBoundingClientRect()}
+  C.pick(i,me,s?{w:r.width,h:Math.max(160,innerHeight*.56-r.top),min:.5,max:.72}:{w:Math.max(500,r.right-Math.max(0,innerWidth-r.right<440?440:0)-r.left),h:r.height,min:.5,max:.85});return}
+ $('t').querySelectorAll('.hit').forEach(x=>x.classList.remove('hit'));const n=$('t').querySelector(`[data-p=${i}]`);if(n){n.classList.add('hit');const r=n.getBoundingClientRect(),t=$('t').getBoundingClientRect();$('t').scrollBy(r.left-t.left-t.width/3,r.top-t.top-(innerWidth<760?60:t.height/2))}};
+document.addEventListener('click',e=>{const q=e.target.closest('[data-p],[data-me],[data-share],#x');if(!q){if(C&&e.target.closest('#t')&&!e.target.closest('[data-f]'))close();return}
+ if(q.id==='x')return close();
+ if(q.dataset.me){me=q.dataset.me;if(!C)show('all');cap();if(me==='mikey')home();else goto(me);return}
+ if(q.dataset.share){const url=location.origin+location.pathname+'#'+q.dataset.share;if(navigator.share)navigator.share({title:P[q.dataset.share][0],url}).catch(()=>{});else navigator.clipboard.writeText(url).then(()=>{q.textContent='Link copied'});return}
+ if(q.closest('#sources'))$('tabs').scrollIntoView();goto(q.dataset.p)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
 const lab={};Object.keys(P).forEach(i=>{const a=par(i),q=partners(i);lab[P[i][0]+(a.length?`, child of ${a.map(x=>P[x][0]).join(' and ')}`:q.length?`, partner of ${P[q[0]][0]}`:'')]=i});
 $('names').innerHTML=Object.keys(lab).map(n=>`<option value="${n}">`).join('');
 $('q').oninput=e=>{if(lab[e.target.value])goto(lab[e.target.value])};
@@ -139,9 +156,9 @@ $('srcs').innerHTML=srcs();
 const tabs=[...$('bar').children],to=a=>$(a.hash.slice(1));
 const mark=()=>{const end=scrollY+innerHeight>=document.documentElement.scrollHeight-4,on=end?tabs.at(-1):tabs.findLast(a=>to(a).getBoundingClientRect().top<innerHeight/3)||tabs[0];tabs.forEach(a=>a===on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
 addEventListener('scroll',mark,{passive:true});addEventListener('resize',mark);
-document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();$('card').hidden=true;to(a).scrollIntoView();try{history.replaceState(null,'',a.hash)}catch{}});
-addEventListener('load',()=>{const a=tabs.find(a=>a.hash===location.hash);if(a)to(a).scrollIntoView();mark()});
-$('zoom').onclick=e=>{const z=e.target.dataset.z;if(z==='fit')C.fit();else if(z==='me')home();else if(z)C.scale(C.s*(z==='in'?1.35:.74))};
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();close();to(a).scrollIntoView();try{history.replaceState(null,'',a.hash)}catch{}});
+addEventListener('load',()=>{const a=tabs.find(a=>a.hash===location.hash);if(a)to(a).scrollIntoView();else{const i=location.hash.slice(1);if(Object.hasOwn(P,i)){$('zoom').scrollIntoView();goto(i)}}mark()});
+$('zoom').onclick=e=>{const z=e.target.dataset.z;if(z==='fit')C.fit();else if(z==='me')home();else if(z==='fold'){const f=!C.folded;C.foldAll(f);if(f)C.fit();else home()}else if(z)C.scale(C.s*(z==='in'?1.35:.74))};
 // pinch with two fingers, drag with a mouse, ctrl or trackpad pinch with a wheel
 {const t=$('t');let d=0,m=null,moved=false;const span=e=>Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY),box=()=>t.getBoundingClientRect();
 t.addEventListener('touchstart',e=>{if(C&&e.touches.length===2)d=span(e)/C.s},{passive:true});
@@ -152,7 +169,7 @@ t.addEventListener('pointerdown',e=>{moved=false;if(C&&e.pointerType==='mouse'&&
 addEventListener('pointermove',e=>{if(!m)return;const x=m[0]-e.clientX,y=m[1]-e.clientY;if(!moved&&Math.hypot(x-t.scrollLeft,y-t.scrollTop)<5)return;moved=true;t.classList.add('drag');t.scrollLeft=x;t.scrollTop=y});
 addEventListener('pointerup',()=>{m=null;t.classList.remove('drag')});
 t.addEventListener('click',e=>{if(moved){e.stopPropagation();moved=false}},true)}
-document.fonts?.ready.then(()=>{if(C)C.draw()});
 show('all');mark();
+document.fonts?.ready.then(()=>{if(C)C.draw()});
 }
 </script></body></html>
