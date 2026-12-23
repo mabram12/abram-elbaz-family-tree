@@ -184,9 +184,9 @@
 2 DATE 1873
 1 DEAT
 2 DATE 1940
-1 NOTE Shown under Ribi in the book. I first read her as Ribi’s daughter, but MyHeritage has Ribi born in 1870, so that can’t be right. She may have been Ribi’s wife. Please check the boo
-2 CONC k. Sources: The family book, photographed pages; MyHeritage member trees, Ribi Abramov https://www.myheritage.com/names/ribi_abramov
-1 FAMC @F18@
+1 NOTE Shown under Ribi in the book. MyHeritage has Ribi born in 1870, so she can’t be his daughter. She was probably his wife, so that is where she is placed here, but MyHeritage names h
+2 CONC is wife as Hevsi. Please check the book. Sources: The family book, photographed pages; MyHeritage member trees, Ribi Abramov https://www.myheritage.com/names/ribi_abramov
+1 FAMS @F18@
 0 @I24@ INDI
 1 NAME Joseph /Abramov/
 1 SEX M
@@ -921,7 +921,7 @@
 1 CHIL @I24@
 0 @F18@ FAM
 1 HUSB @I22@
-1 CHIL @I23@
+1 WIFE @I23@
 0 @F19@ FAM
 1 HUSB @I20@
 1 WIFE @I21@
