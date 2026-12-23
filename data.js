@@ -1,6 +1,6 @@
 // Sources: M = Mikey's message, B = the family book (photographed pages), others are links
 const SRC={
-M:["What Mikey told me"],B:["The family book, photographed pages"],
+M:["Told by Mikey"],B:["The family book, photographed pages"],
 BT:["Rybakov, “On the Bukharan Jewish merchant class”, Bukharian Times no. 542 (Russian)","https://www.bukhariantimes.org/wp-content/uploads/2023/06/bt-542_BukharianTimes_opt.mobil_.pdf"],
 MT:["Vavilova, “The Vadyaevs”, Letters about Tashkent, 2013 (Russian)","https://mytashkent.uz/2013/08/29/vad-yaevy/"],
 DT:["Doca Tours, “Golden age of Bukhara Jews: oligarchs of Kokand”","https://doca-tours.com/golden-age-of-bukhara-jews-oligarchs-of-kokand/"],
@@ -17,6 +17,25 @@ MI:["MyHeritage member trees, Israel Abramov","https://www.myheritage.com/names/
 MR:["MyHeritage member trees, Ribi Abramov","https://www.myheritage.com/names/ribi_abramov"],
 ML:["MyHeritage member trees, Lev Kalendarev","https://www.myheritage.com/names/lev_kalendarev"],
 CY:["Cyclopedia, Jews in Kokand (Russian)","https://cyclowiki.org/wiki/%D0%95%D0%B2%D1%80%D0%B5%D0%B8_%D0%B2_%D0%9A%D0%BE%D0%BA%D0%B0%D0%BD%D0%B4%D0%B5"]};
+// for the Sources tab: source key:[group, what it tells us]
+const NOTE={M:["fam","Mikey’s brother and sisters, and his mother’s family."],
+B:["fam","Both printed trees, the portraits and the map of the journey to London. Most of this page rests on it."],
+BT:["art","See page 21. It lists Kokand’s merchants and gives short lives of Chaim, Sion and Yacob Vadyaev."],
+MT:["art","The Vadyaevs’ rise, Chaim’s five children, and what became of their buildings."],
+DT:["art","The mansion that is now Kokand’s city hall, the Metropole Hotel, Raphael’s death and the escape abroad."],
+NS:["art","Dates for the trading house, the Jewish school and the Kokand Autonomy."],
+CY:["art","The Jewish community of Kokand, including the 1918 pogrom."],
+CH:["rec","Past and present directors of the family company, with birth years."],
+EN:["rec","When the company was set up, and recent changes to its directors."],
+MI:["tre","Israel’s death in 1921, his wife’s maiden name and two of his daughters."],
+MR:["tre","Ribi’s dates, wife and children."],
+ML:["tre","Lyova’s full name, his wife’s maiden name and his death in 2014."],
+GE:["tre","A profile of Chaim with the same dates as the other sources."],
+LO:["bac","Why about 4,000 Bukharan Jews fled Soviet Central Asia in the 1930s, and how."],
+SO:["bac","When the Solovki prison closed, which raises a question about Yacob Kalendarev’s death."],
+JV:["bac","The history of the Elbaz surname. It doesn’t prove a link to this family."],
+AL:["bac","The history of the Elmosnino surname. It doesn’t prove a link to this family."],
+MO:["bac","When and why Jews left Morocco, and where they went."]};
 // id:[name, sex, dates, note, sources, picture]
 const P={
 mikey:["Michael “Mikey” Abram","M","","You. Your great-grandfather Misha’s name in full was Mishael.","M"],
