@@ -1,5 +1,5 @@
 // The whole-family chart. People and families come from P and F in data.js.
-const UNSURE=new Set(['sarar','mazalm']); // people whose link to the family isn't certain
+const UNSURE=new Set(['sarar','yehouda','yaakove','hasdai']); // people whose link to the family isn't certain
 const famOf=i=>F.find(f=>f[2].includes(i)),own=i=>F.filter(f=>f[0]===i||f[1]===i);
 const parentsOf=i=>(famOf(i)||[]).slice(0,2).filter(Boolean);
 const mates=i=>[...new Set(own(i).map(f=>f[0]===i?f[1]:f[0]).filter(Boolean))],kidsOf=i=>[...new Set(own(i).flatMap(f=>f[2]))];
@@ -32,8 +32,8 @@ function kinship(me,i){
 function familyChart(host,{line,mum,face,gap=78,pad=200,onfold=()=>{}}){ // pad leaves room on the left for the row names
 // Left-to-right order of the blocks. a+b is a couple side by side, ~a is a's brothers and sisters with their
 // descendants, *a is a's children. Anyone left out is added at the end of their row.
-const ORDER='chaim+sarav ~isaac isaac+malkov ~panina panina+yacob malkoj+josephs+panir ~yacob ~yaffa avromi+avromiw ~israel israel+saras ~misha misha+yaffa ~michael michael+judy sidney+aimee millie ~tony tony+patou *tony dan+mimi eli+esthere chaimelm+freha mazalm ~patou ~mimi';
-const ROWS=['Mikey’s generation','Parents','Grandparents','Great-grandparents','2× great-grandparents','3× great-grandparents','4× great-grandparents'];
+const ORDER='chaim+sarav ~isaac isaac+malkov ~panina panina+yacob malkoj+josephs+panir ~yacob ~yaffa avromi+avromiw ~israel israel+saras ~misha misha+yaffa ~michael michael+judy sidney+aimee millie ~tony tony+patou *tony dan+mimi eli+esthere abrahame+clara abrahama+miriama chaimelm+freha josephel+chemha salomonm+mazalm yehouda abrahamc+donnac yaakove hasdai ~patou ~mimi';
+const ROWS=['Mikey’s generation','Parents','Grandparents','Great-grandparents','2× great-grandparents','3× great-grandparents','4× great-grandparents','5× great-grandparents'];
 const W=126,JOIN=24,GAP=20;
 
 const gen={mikey:0};
@@ -144,5 +144,5 @@ return {draw,scale,fly,get s(){return s},get size(){return size},get folded(){re
   if(n>=min)fly((l+r)/2,(t+b)/2,n,w/2,h/2);else fly(px(i),at[i].u.y+40,Math.max(min,Math.min(max,s)),w/2,h/2)},
  clear(){picked=null;room=0;sz.style.height=size[1]*s+'px';host.classList.remove('pick');svg.lastChild.innerHTML='';ch.querySelectorAll('.on,.way,.hit').forEach(b=>b.classList.remove('on','way','hit'))},
  // puts person i in the middle, with the top of person j's row at a fraction fy of the height
- centre(i,j,fy,n){fly(px(i),at[j].u.y,n,host.clientWidth/2,host.clientHeight*fy)}};
+ centre(i,j,fy,n){fly((px(i)+px(j))/2,at[j].u.y,n,host.clientWidth/2,host.clientHeight*fy)}};
 }
