@@ -32,7 +32,7 @@ function kinship(me,i){
 function familyChart(host,{line,mum,face,gap=78,pad=200,onfold=()=>{}}){ // pad leaves room on the left for the row names
 // Left-to-right order of the blocks. a+b is a couple side by side, ~a is a's brothers and sisters with their
 // descendants, *a is a's children. Anyone left out is added at the end of their row.
-const ORDER='chaim+sarav ~isaac isaac+malkov ~panina panina+yacob malkoj+josephs+panir ~yacob ~yaffa avromi+avromiw ~israel israel+saras ~misha misha+yaffa ~michael michael+judy sidney+aimee millie ~tony tony+patou *tony dan+mimi eli+esthere abrahame+clara abrahama+miriama chaimelm+freha josephel+chemha salomonm+mazalm yehouda abrahamc+donnac yaakove hasdai ~patou ~mimi';
+const ORDER='chaim+sarav ~isaac isaac+malkov ~panina panina+yacob malkoj+josephs+panir ~yacob ~yaffa avromi+avromiw ~israel israel+saras ~misha misha+yaffa ~michael michael+judy sidney+aimee millie ~tony tony+patou *tony ~dan dan+mimi eli+esthere abrahame+clara abrahama+miriama chaimelm+freha josephel+chemha salomonm+mazalm yehouda abrahamc+donnac yaakove hasdai ~patou ~mimi';
 const ROWS=['Mikey’s generation','Parents','Grandparents','Great-grandparents','2× great-grandparents','3× great-grandparents','4× great-grandparents','5× great-grandparents'];
 const W=126,JOIN=24,GAP=20;
 

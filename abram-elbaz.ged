@@ -43,7 +43,7 @@
 1 NOTE She left Morocco when she was 12. The Jewish Chronicle announced her engagement to Tony, and their wedding at Bevis Marks Synagogue in London. Sources: Told by Mikey; The family bo
 2 CONC ok, photographed pages; The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
 1 FAMS @F31@
-1 FAMC @F37@
+1 FAMC @F38@
 0 @I7@ INDI
 1 NAME Jeremy /Abram/
 1 SEX M
@@ -93,7 +93,7 @@
 1 NOTE The book leaves out her maiden name. The Jewish Chronicle announced her engagement to Michael as the only child of Mr and Mrs Sidney Alexander. Sources: The family book, photograph
 2 CONC ed pages; The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
 1 FAMS @F28@
-1 FAMC @F50@
+1 FAMC @F51@
 0 @I14@ INDI
 1 NAME Helena /Abram/
 1 SEX F
@@ -706,6 +706,11 @@
 1 NOTE Sources: The family book, photographed pages
 1 FAMC @F4@
 0 @I109@ INDI
+1 NAME Albert /Elbaz/
+1 SEX M
+1 NOTE Dan’s brother. He went to live in Cleveland, Ohio, and became a rabbi. Sources: Told by Mikey
+1 FAMC @F34@
+0 @I110@ INDI
 1 NAME Dan Joseph /Elbaz/
 1 SEX M
 1 NOTE He founded a successful forwarding firm, Dan Elbaz Transitaire. Mikey says he was also an underground agent for the American Joint Distribution Committee, helping Jews emigrate t
@@ -714,51 +719,57 @@
 2 CONC om/research/collection/the-jewish-chronicle/colid-10148; England and Wales death records, on MyHeritage https://www.myheritage.com/research; Geneanet, Farouz Crosby family tree htt
 2 CONC ps://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba
 1 FAMC @F34@
-1 FAMS @F37@
-0 @I110@ INDI
+1 FAMS @F38@
+0 @I111@ INDI
 1 NAME Mimi /Elmosnino/
 1 SEX F
 1 NOTE Born in Mogador, now called Essaouira. A Geneanet family tree lists her as Simone Mimy, with Dan, their five children and her five brothers and sisters. Sources: Told by Mikey; Th
 2 CONC e Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148; MyHeritage member trees, Farouz and Merran famili
 2 CONC es https://www.myheritage.com/research; Geneanet, Farouz Crosby family tree https://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba
-1 FAMS @F37@
-1 FAMC @F48@
-0 @I111@ INDI
+1 FAMS @F38@
+1 FAMC @F49@
+0 @I112@ INDI
 1 NAME Shlomo /Elmosnino/
 1 SEX M
 1 NOTE Mimi’s brother. His nephew’s tree on Geneanet calls him Meir Shlomo. That fits a Solomon Meyer Elmosnino in England’s death records, so the years are probably his. Neither Geneane
 2 CONC t tree shows a wife or children. Sources: Told by Mikey; Geneanet, Simon Bohbot family tree https://gw.geneanet.org/simbob?lang=en&m=N&v=elmosnino; Geneanet, Farouz Crosby family t
 2 CONC ree https://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba; England and Wales death records, on MyHeritage https://www.myheritage.com/research
-1 FAMC @F48@
-0 @I112@ INDI
-1 NAME Nino /Elmosnino/
-1 SEX F
-1 NOTE Mimi’s sister, listed as Noémie in two Geneanet trees. The other five children match by name. Neither tree shows a husband or children. Sources: Told by Mikey; Geneanet, Simon Bohb
-2 CONC ot family tree https://gw.geneanet.org/simbob?lang=en&m=N&v=elmosnino; Geneanet, Farouz Crosby family tree https://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba
-1 FAMC @F48@
+1 FAMC @F49@
 0 @I113@ INDI
+1 NAME Naomie /Elmosnino/
+1 SEX F
+1 NOTE Mimi’s sister. She married Momi Azoulay. Two Geneanet trees list her as Noémie, and neither shows her husband or any children. Sources: Told by Mikey; Geneanet, Simon Bohbot famil
+2 CONC y tree https://gw.geneanet.org/simbob?lang=en&m=N&v=elmosnino; Geneanet, Farouz Crosby family tree https://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba
+1 FAMS @F37@
+1 FAMC @F49@
+0 @I114@ INDI
+1 NAME Momi /Azoulay/
+1 SEX M
+1 NOTE The husband of Mimi’s sister Naomie. Sources: Told by Mikey
+1 FAMS @F37@
+0 @I115@ INDI
 1 NAME Chaim /Elmosnino/
 1 SEX M
 1 NOTE Mimi’s brother, listed as Haïm in two Geneanet trees. Neither shows a wife or children. Sources: Told by Mikey; Geneanet, Simon Bohbot family tree https://gw.geneanet.org/simbob?la
 2 CONC ng=en&m=N&v=elmosnino; Geneanet, Farouz Crosby family tree https://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba
-1 FAMC @F48@
-0 @I114@ INDI
+1 FAMC @F49@
+0 @I116@ INDI
 1 NAME Lizette /Elmosnino/
 1 SEX F
 1 NOTE Mimi’s sister. She married David Elkaim. The Geneanet tree gives them four children. It names Audrey and Roger, and keeps the other two private. Sources: Told by Mikey; Geneanet, F
 2 CONC arouz Crosby family tree https://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba; MyHeritage member trees, Farouz and Merran families https://www.myheritage.com/researc
 2 CONC h
 1 FAMS @F35@
-1 FAMC @F48@
-0 @I115@ INDI
+1 FAMC @F49@
+0 @I117@ INDI
 1 NAME Viviane /Elmosnino/
 1 SEX F
 1 NOTE Mimi’s sister. She married Albert Bohbot, and they have three children, Simon, Sabine and Joseph. The Jewish Chronicle names her as Viviane Elmosnino-Bohbot, of Montpellier in Fran
 2 CONC ce. Sources: Told by Mikey; Geneanet, Simon Bohbot family tree https://gw.geneanet.org/simbob?lang=en&m=N&v=elmosnino; The Jewish Chronicle, family notices, on MyHeritage https://w
 2 CONC ww.myheritage.com/research/collection/the-jewish-chronicle/colid-10148; Geneanet, Farouz Crosby family tree https://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba
 1 FAMS @F36@
-1 FAMC @F48@
-0 @I116@ INDI
+1 FAMC @F49@
+0 @I118@ INDI
 1 NAME Avromi /Kusa/
 1 SEX M
 1 BIRT
@@ -767,12 +778,12 @@
 2 CONC , and later Abram, very likely comes from his first name. One tree also lists his father, but the name is hidden without a subscription. Sources: MyHeritage search results, membe
 2 CONC r trees and Geni https://www.myheritage.com/research
 1 FAMS @F17@
-0 @I117@ INDI
+0 @I119@ INDI
 1 NAME Unknown /Ibrahimboy/
 1 SEX F
 1 NOTE Her maiden name comes from one MyHeritage tree. Her first name is hidden there. Sources: MyHeritage search results, member trees and Geni https://www.myheritage.com/research
 1 FAMS @F17@
-0 @I118@ INDI
+0 @I120@ INDI
 1 NAME Eli /Elbaz/
 1 SEX M
 1 BIRT
@@ -783,7 +794,7 @@
 2 CONC rg/natfarouz?lang=en&n=elmosnino&p=shimon+baba; MyHeritage member trees, Farouz and Merran families https://www.myheritage.com/research
 1 FAMC @F32@
 1 FAMS @F34@
-0 @I119@ INDI
+0 @I121@ INDI
 1 NAME Esther /Ayache/
 1 SEX F
 1 DEAT
@@ -793,15 +804,15 @@
 2 CONC ?lang=en&n=elmosnino&p=shimon+baba; Yahasra, Esther Elbaz’s grave, Casablanca (French) https://yahasra.org/burial/esther-elbaz-28e0277141e2--22943
 1 FAMC @F33@
 1 FAMS @F34@
-0 @I120@ INDI
+0 @I122@ INDI
 1 NAME Chaim /Elmosnino/
 1 SEX M
 1 NOTE Mimi’s father. Mikey knows him as Chaim. Two Geneanet trees, one kept by his grandson, call him Shimon, nicknamed Baba, with the same wife and children. He may have used both names
 2 CONC , or Chaim may have been only his son’s name. Sources: Told by Mikey; Geneanet, Simon Bohbot family tree https://gw.geneanet.org/simbob?lang=en&m=N&v=elmosnino; Geneanet, Farouz Cr
 2 CONC osby family tree https://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba
-1 FAMC @F46@
-1 FAMS @F48@
-0 @I121@ INDI
+1 FAMC @F47@
+1 FAMS @F49@
+0 @I123@ INDI
 1 NAME Freha /Merran/
 1 SEX F
 1 BIRT
@@ -812,78 +823,78 @@
 2 CONC y Mikey; MyHeritage member trees, Farouz and Merran families https://www.myheritage.com/research; Geneanet, Simon Bohbot family tree https://gw.geneanet.org/simbob?lang=en&m=N&v=el
 2 CONC mosnino; Geneanet, Farouz Crosby family tree https://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba; England and Wales death records, on MyHeritage https://www.myherit
 2 CONC age.com/research; The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
-1 FAMC @F47@
-1 FAMS @F48@
-0 @I122@ INDI
+1 FAMC @F48@
+1 FAMS @F49@
+0 @I124@ INDI
 1 NAME Mazaltov /Merran/
 1 SEX F
 1 NOTE Freha’s mother, also written Mazal. Her maiden name isn’t known. The Geneanet tree says she was also married to Nessim Attias and had three daughters with him. Sources: Geneanet, F
 2 CONC arouz Crosby family tree https://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba; MyHeritage member trees, Farouz and Merran families https://www.myheritage.com/researc
 2 CONC h
-1 FAMS @F47@
-0 @I123@ INDI
+1 FAMS @F48@
+0 @I125@ INDI
 1 NAME Salomon /Merran/
 1 SEX M
 1 NOTE Freha’s father. The Geneanet tree also gives him a son, Joseph. Sources: Geneanet, Farouz Crosby family tree https://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba
-1 FAMS @F47@
-0 @I124@ INDI
+1 FAMS @F48@
+0 @I126@ INDI
 1 NAME David /Elkaim/
 1 SEX M
 1 NOTE Married Lizette. Sources: Geneanet, Farouz Crosby family tree https://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba
 1 FAMS @F35@
-0 @I125@ INDI
+0 @I127@ INDI
 1 NAME Audrey /Elkaim/
 1 SEX F
 1 NOTE Daughter of Lizette and David. Sources: Geneanet, Farouz Crosby family tree https://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba
 1 FAMC @F35@
-0 @I126@ INDI
+0 @I128@ INDI
 1 NAME Roger /Elkaim/
 1 SEX M
 1 NOTE Son of Lizette and David. Sources: Geneanet, Farouz Crosby family tree https://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba
 1 FAMC @F35@
-0 @I127@ INDI
+0 @I129@ INDI
 1 NAME Albert /Bohbot/
 1 SEX M
 1 NOTE Married Viviane. The Jewish Chronicle says they were from Montpellier in France. Sources: Geneanet, Simon Bohbot family tree https://gw.geneanet.org/simbob?lang=en&m=N&v=elmosnino
 2 CONC ; The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
 1 FAMS @F36@
-0 @I128@ INDI
+0 @I130@ INDI
 1 NAME Sabine /Bohbot/
 1 SEX F
 1 NOTE Daughter of Viviane and Albert. The Jewish Chronicle announced her engagement. Sources: Geneanet, Simon Bohbot family tree https://gw.geneanet.org/simbob?lang=en&m=N&v=elmosnino; T
 2 CONC he Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
 1 FAMC @F36@
-0 @I129@ INDI
+0 @I131@ INDI
 1 NAME Simon /Bohbot/
 1 SEX M
 1 NOTE Son of Viviane and Albert. He keeps a family tree on Geneanet. Sources: Geneanet, Simon Bohbot family tree https://gw.geneanet.org/simbob?lang=en&m=N&v=elmosnino
 1 FAMC @F36@
-0 @I130@ INDI
+0 @I132@ INDI
 1 NAME Joseph /Bohbot/
 1 SEX M
 1 NOTE Son of Viviane and Albert. Sources: Geneanet, Simon Bohbot family tree https://gw.geneanet.org/simbob?lang=en&m=N&v=elmosnino
 1 FAMC @F36@
-0 @I131@ INDI
+0 @I133@ INDI
 1 NAME Abraham /Elbaz/
 1 SEX M
 1 NOTE Eli’s father. Sources: Geneanet, Farouz Crosby family tree https://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba
 1 FAMS @F32@
-0 @I132@ INDI
+0 @I134@ INDI
 1 NAME Clara
 1 SEX F
 1 NOTE Eli’s mother. Her maiden name isn’t known. Sources: Geneanet, Farouz Crosby family tree https://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba
 1 FAMS @F32@
-0 @I133@ INDI
+0 @I135@ INDI
 1 NAME Abraham /Ayache/
 1 SEX M
 1 NOTE Esther’s father. Sources: Geneanet, Farouz Crosby family tree https://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba
 1 FAMS @F33@
-0 @I134@ INDI
+0 @I136@ INDI
 1 NAME Miriam
 1 SEX F
 1 NOTE Esther’s mother. Her maiden name isn’t known. Sources: Geneanet, Farouz Crosby family tree https://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba
 1 FAMS @F33@
-0 @I135@ INDI
+0 @I137@ INDI
 1 NAME Joseph /Elmosnino/
 1 SEX M
 1 BIRT
@@ -892,169 +903,169 @@
 2 CONC hter, Marcelle. A Joseph Elmoznino buried in Safi in the 1930s may be him. The cemetery register reads that stone as “son of Abraham”, which doesn’t match the tree. Sources: Genean
 2 CONC et, Farouz Crosby family tree https://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba; Yahasra, Joseph Elmoznino’s grave, Safi (French) https://yahasra.org/burial/josep
 2 CONC h-elmoznino-6933447f50d4--46506
-1 FAMC @F44@
-1 FAMS @F46@
-0 @I136@ INDI
+1 FAMC @F45@
+1 FAMS @F47@
+0 @I138@ INDI
 1 NAME Chemha /Cohen/
 1 SEX F
 1 BIRT
 2 DATE 1865
 1 NOTE Joseph’s wife, probably born in Safi. Sources: Geneanet, Farouz Crosby family tree https://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba
-1 FAMC @F45@
-1 FAMS @F46@
-0 @I137@ INDI
+1 FAMC @F46@
+1 FAMS @F47@
+0 @I139@ INDI
 1 NAME Abraham /Cohen/
 1 SEX M
 1 BIRT
 2 DATE 1835
 1 NOTE Chemha’s father. Sources: Geneanet, Farouz Crosby family tree https://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba
-1 FAMS @F45@
-0 @I138@ INDI
+1 FAMS @F46@
+0 @I140@ INDI
 1 NAME Donna
 1 SEX F
 1 NOTE Chemha’s mother. Her maiden name isn’t known. Sources: Geneanet, Farouz Crosby family tree https://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba
-1 FAMS @F45@
-0 @I139@ INDI
+1 FAMS @F46@
+0 @I141@ INDI
 1 NAME Yehouda /Elmosnino/
 1 SEX M
 1 NOTE The Geneanet tree marks his name with a question mark. Its author isn’t sure whether Joseph was his son or the son of his brother Aharon. A gravestone in Safi that may be Joseph’
 2 CONC s names a third possibility, Abraham. Sources: Geneanet, Farouz Crosby family tree https://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba; Yahasra, Joseph Elmoznino’
 2 CONC s grave, Safi (French) https://yahasra.org/burial/joseph-elmoznino-6933447f50d4--46506
-1 FAMC @F43@
-1 FAMS @F44@
-0 @I140@ INDI
+1 FAMC @F44@
+1 FAMS @F45@
+0 @I142@ INDI
 1 NAME Yaakov /Elmosnino/
 1 SEX M
 1 BIRT
 2 DATE 1800
 1 NOTE From Mogador. The Geneanet tree makes him Joseph’s grandfather whether Joseph’s father was Yehouda or Aharon. Sources: Geneanet, Farouz Crosby family tree https://gw.geneanet.org/n
 2 CONC atfarouz?lang=en&n=elmosnino&p=shimon+baba
-1 FAMC @F42@
-1 FAMS @F43@
-0 @I141@ INDI
+1 FAMC @F43@
+1 FAMS @F44@
+0 @I143@ INDI
 1 NAME Hasdai /Elmosnino/
 1 SEX M
 1 BIRT
 2 DATE 1770
 1 NOTE From Mogador. The Geneanet tree carries on to an Abraham Almosnino born about 1420, but the next two generations above Hasdai have no first names, so this tree stops here. Sources
 2 CONC : Geneanet, Farouz Crosby family tree https://gw.geneanet.org/natfarouz?lang=en&n=elmosnino&p=shimon+baba
-1 FAMS @F42@
-0 @I142@ INDI
+1 FAMS @F43@
+0 @I144@ INDI
 1 NAME Sandra /Elbaz/
 1 SEX F
 1 NOTE She married Marc Meyer, and they have two children, Eli and Leah. The Jewish Chronicle announced the marriage. Sources: The Jewish Chronicle, family notices, on MyHeritage https://
 2 CONC www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148; Told by Mikey
-1 FAMC @F37@
-1 FAMS @F38@
-0 @I143@ INDI
+1 FAMC @F38@
+1 FAMS @F39@
+0 @I145@ INDI
 1 NAME Corinne Yael /Elbaz/
 1 SEX F
 1 NOTE She married Jack Nemetnejad, and they have five children, Gabrielle, Avi, Natalie, Sophie and Jojo. The Jewish Chronicle announced the marriage. Sources: The Jewish Chronicle, fami
 2 CONC ly notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148; Told by Mikey
-1 FAMC @F37@
-1 FAMS @F39@
-0 @I144@ INDI
+1 FAMC @F38@
+1 FAMS @F40@
+0 @I146@ INDI
 1 NAME Daniele Esther /Elbaz/
 1 SEX F
 1 NOTE She has three children, Natasha, Emma and Olivia. She shares her middle name with her grandmother Esther. The Jewish Chronicle announced her marriage to Robert Fletcher. Sources: T
 2 CONC he Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148; Told by Mikey
-1 FAMC @F37@
-1 FAMS @F40@
-0 @I145@ INDI
+1 FAMC @F38@
+1 FAMS @F41@
+0 @I147@ INDI
 1 NAME Eric /Elbaz/
 1 SEX M
 1 NOTE He married Jane, and they have three children, Joseph, Sammy and Lucy. Dan and Mimi announced his barmitzvah in the Jewish Chronicle. Sources: The Jewish Chronicle, family notices
 2 CONC , on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148; Told by Mikey
-1 FAMC @F37@
-1 FAMS @F41@
-0 @I146@ INDI
+1 FAMC @F38@
+1 FAMS @F42@
+0 @I148@ INDI
 1 NAME Marc /Meyer/
 1 NOTE Married Sandra. The Jewish Chronicle spells the name Marc. Sources: Told by Mikey; The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collectio
 2 CONC n/the-jewish-chronicle/colid-10148
-1 FAMS @F38@
-0 @I147@ INDI
+1 FAMS @F39@
+0 @I149@ INDI
 1 NAME Eli /Meyer/
 1 NOTE Child of Sandra and Marc. Sources: Told by Mikey
-1 FAMC @F38@
-0 @I148@ INDI
+1 FAMC @F39@
+0 @I150@ INDI
 1 NAME Leah /Meyer/
 1 NOTE Child of Sandra and Marc. Sources: Told by Mikey
-1 FAMC @F38@
-0 @I149@ INDI
-1 NAME Jack /Nemetnejad/
-1 NOTE Married Corinne. Sources: Told by Mikey; The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
-1 FAMS @F39@
-0 @I150@ INDI
-1 NAME Gabrielle /Nemetnejad/
-1 NOTE Child of Corinne and Jack. Sources: Told by Mikey
 1 FAMC @F39@
 0 @I151@ INDI
+1 NAME Jack /Nemetnejad/
+1 NOTE Married Corinne. Sources: Told by Mikey; The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
+1 FAMS @F40@
+0 @I152@ INDI
+1 NAME Gabrielle /Nemetnejad/
+1 NOTE Child of Corinne and Jack. Sources: Told by Mikey
+1 FAMC @F40@
+0 @I153@ INDI
 1 NAME Avi /Nemetnejad/
 1 NOTE Child of Corinne and Jack. Sources: Told by Mikey
-1 FAMC @F39@
-0 @I152@ INDI
+1 FAMC @F40@
+0 @I154@ INDI
 1 NAME Natalie /Nemetnejad/
 1 NOTE Child of Corinne and Jack. Sources: Told by Mikey
-1 FAMC @F39@
-0 @I153@ INDI
+1 FAMC @F40@
+0 @I155@ INDI
 1 NAME Sophie /Nemetnejad/
 1 NOTE Child of Corinne and Jack. Sources: Told by Mikey
-1 FAMC @F39@
-0 @I154@ INDI
+1 FAMC @F40@
+0 @I156@ INDI
 1 NAME Jojo /Nemetnejad/
 1 NOTE Child of Corinne and Jack. Sources: Told by Mikey
-1 FAMC @F39@
-0 @I155@ INDI
-1 NAME Robert /Fletcher/
-1 NOTE Married Daniele. Sources: The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
-1 FAMS @F40@
-0 @I156@ INDI
-1 NAME Natasha /Fletcher/
-1 NOTE Child of Daniele and Robert. Sources: Told by Mikey
 1 FAMC @F40@
 0 @I157@ INDI
+1 NAME Robert /Fletcher/
+1 NOTE Married Daniele. Sources: The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
+1 FAMS @F41@
+0 @I158@ INDI
+1 NAME Natasha /Fletcher/
+1 NOTE Child of Daniele and Robert. Sources: Told by Mikey
+1 FAMC @F41@
+0 @I159@ INDI
 1 NAME Emma /Fletcher/
 1 NOTE Child of Daniele and Robert. Sources: Told by Mikey
-1 FAMC @F40@
-0 @I158@ INDI
+1 FAMC @F41@
+0 @I160@ INDI
 1 NAME Olivia /Fletcher/
 1 NOTE Child of Daniele and Robert. Sources: Told by Mikey
-1 FAMC @F40@
-0 @I159@ INDI
-1 NAME Jane /Elbaz/
-1 NOTE Married Eric. Her surname before she married isn’t recorded here yet. Sources: Told by Mikey
-1 FAMS @F41@
-0 @I160@ INDI
-1 NAME Joseph /Elbaz/
-1 NOTE Child of Eric and Jane. Sources: Told by Mikey
 1 FAMC @F41@
 0 @I161@ INDI
+1 NAME Jane /Elbaz/
+1 NOTE Married Eric. Her surname before she married isn’t recorded here yet. Sources: Told by Mikey
+1 FAMS @F42@
+0 @I162@ INDI
+1 NAME Joseph /Elbaz/
+1 NOTE Child of Eric and Jane. Sources: Told by Mikey
+1 FAMC @F42@
+0 @I163@ INDI
 1 NAME Sammy /Elbaz/
 1 NOTE Child of Eric and Jane. Sources: Told by Mikey
-1 FAMC @F41@
-0 @I162@ INDI
+1 FAMC @F42@
+0 @I164@ INDI
 1 NAME Lucy /Elbaz/
 1 NOTE Child of Eric and Jane. Sources: Told by Mikey
-1 FAMC @F41@
-0 @I163@ INDI
+1 FAMC @F42@
+0 @I165@ INDI
 1 NAME Sidney /Alexander/
 1 SEX M
 1 NOTE Judy’s father. The Jewish Chronicle calls Judy the only child of Sidney and Aimee. Sources: The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/
 2 CONC collection/the-jewish-chronicle/colid-10148
-1 FAMS @F50@
-0 @I164@ INDI
+1 FAMS @F51@
+0 @I166@ INDI
 1 NAME Aimee /Lazar/
 1 SEX F
 1 NOTE Judy’s mother. Her death notice names Joanne, Tony and Jeremy as her grandchildren. She lived to see Tony and Patricia engaged. Sources: The Jewish Chronicle, family notices, on My
 2 CONC Heritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
-1 FAMC @F49@
-1 FAMS @F50@
-0 @I165@ INDI
+1 FAMC @F50@
+1 FAMS @F51@
+0 @I167@ INDI
 1 NAME Millie /Lazar/
 1 SEX F
 1 NOTE Aimee’s mother. She is named in a Jewish Chronicle notice, and Aimee had a brother, Roger. Sources: The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/r
 2 CONC esearch/collection/the-jewish-chronicle/colid-10148
-1 FAMS @F49@
+1 FAMS @F50@
 0 @F1@ FAM
 1 HUSB @I91@
 1 WIFE @I92@
@@ -1136,8 +1147,8 @@
 1 CHIL @I87@
 1 CHIL @I88@
 0 @F17@ FAM
-1 HUSB @I116@
-1 WIFE @I117@
+1 HUSB @I118@
+1 WIFE @I119@
 1 CHIL @I22@
 1 CHIL @I24@
 1 CHIL @I26@
@@ -1227,96 +1238,100 @@
 1 CHIL @I3@
 1 CHIL @I4@
 0 @F32@ FAM
-1 HUSB @I131@
-1 WIFE @I132@
-1 CHIL @I118@
-0 @F33@ FAM
 1 HUSB @I133@
 1 WIFE @I134@
-1 CHIL @I119@
-0 @F34@ FAM
-1 HUSB @I118@
-1 WIFE @I119@
-1 CHIL @I109@
-0 @F35@ FAM
-1 HUSB @I124@
-1 WIFE @I114@
-1 CHIL @I125@
-1 CHIL @I126@
-0 @F36@ FAM
-1 HUSB @I127@
-1 WIFE @I115@
-1 CHIL @I129@
-1 CHIL @I128@
-1 CHIL @I130@
-0 @F37@ FAM
-1 HUSB @I109@
-1 WIFE @I110@
-1 CHIL @I6@
-1 CHIL @I142@
-1 CHIL @I143@
-1 CHIL @I144@
-1 CHIL @I145@
-0 @F38@ FAM
-1 HUSB @I146@
-1 WIFE @I142@
-1 CHIL @I147@
-1 CHIL @I148@
-0 @F39@ FAM
-1 HUSB @I149@
-1 WIFE @I143@
-1 CHIL @I150@
-1 CHIL @I151@
-1 CHIL @I152@
-1 CHIL @I153@
-1 CHIL @I154@
-0 @F40@ FAM
-1 HUSB @I155@
-1 WIFE @I144@
-1 CHIL @I156@
-1 CHIL @I157@
-1 CHIL @I158@
-0 @F41@ FAM
-1 HUSB @I145@
-1 WIFE @I159@
-1 CHIL @I160@
-1 CHIL @I161@
-1 CHIL @I162@
-0 @F42@ FAM
-1 HUSB @I141@
-1 CHIL @I140@
-0 @F43@ FAM
-1 HUSB @I140@
-1 CHIL @I139@
-0 @F44@ FAM
-1 HUSB @I139@
-1 CHIL @I135@
-0 @F45@ FAM
-1 HUSB @I137@
-1 WIFE @I138@
-1 CHIL @I136@
-0 @F46@ FAM
+1 CHIL @I120@
+0 @F33@ FAM
 1 HUSB @I135@
 1 WIFE @I136@
-1 CHIL @I120@
-0 @F47@ FAM
-1 HUSB @I123@
-1 WIFE @I122@
 1 CHIL @I121@
-0 @F48@ FAM
+0 @F34@ FAM
 1 HUSB @I120@
 1 WIFE @I121@
 1 CHIL @I110@
+1 CHIL @I109@
+0 @F35@ FAM
+1 HUSB @I126@
+1 WIFE @I116@
+1 CHIL @I127@
+1 CHIL @I128@
+0 @F36@ FAM
+1 HUSB @I129@
+1 WIFE @I117@
+1 CHIL @I131@
+1 CHIL @I130@
+1 CHIL @I132@
+0 @F37@ FAM
+1 HUSB @I114@
+1 WIFE @I113@
+0 @F38@ FAM
+1 HUSB @I110@
+1 WIFE @I111@
+1 CHIL @I6@
+1 CHIL @I144@
+1 CHIL @I145@
+1 CHIL @I146@
+1 CHIL @I147@
+0 @F39@ FAM
+1 HUSB @I148@
+1 WIFE @I144@
+1 CHIL @I149@
+1 CHIL @I150@
+0 @F40@ FAM
+1 HUSB @I151@
+1 WIFE @I145@
+1 CHIL @I152@
+1 CHIL @I153@
+1 CHIL @I154@
+1 CHIL @I155@
+1 CHIL @I156@
+0 @F41@ FAM
+1 HUSB @I157@
+1 WIFE @I146@
+1 CHIL @I158@
+1 CHIL @I159@
+1 CHIL @I160@
+0 @F42@ FAM
+1 HUSB @I147@
+1 WIFE @I161@
+1 CHIL @I162@
+1 CHIL @I163@
+1 CHIL @I164@
+0 @F43@ FAM
+1 HUSB @I143@
+1 CHIL @I142@
+0 @F44@ FAM
+1 HUSB @I142@
+1 CHIL @I141@
+0 @F45@ FAM
+1 HUSB @I141@
+1 CHIL @I137@
+0 @F46@ FAM
+1 HUSB @I139@
+1 WIFE @I140@
+1 CHIL @I138@
+0 @F47@ FAM
+1 HUSB @I137@
+1 WIFE @I138@
+1 CHIL @I122@
+0 @F48@ FAM
+1 HUSB @I125@
+1 WIFE @I124@
+1 CHIL @I123@
+0 @F49@ FAM
+1 HUSB @I122@
+1 WIFE @I123@
 1 CHIL @I111@
 1 CHIL @I112@
 1 CHIL @I113@
-1 CHIL @I114@
 1 CHIL @I115@
-0 @F49@ FAM
-1 HUSB @I165@
-1 CHIL @I164@
+1 CHIL @I116@
+1 CHIL @I117@
 0 @F50@ FAM
-1 HUSB @I163@
-1 WIFE @I164@
+1 HUSB @I167@
+1 CHIL @I166@
+0 @F51@ FAM
+1 HUSB @I165@
+1 WIFE @I166@
 1 CHIL @I13@
 0 TRLR

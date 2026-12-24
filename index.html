@@ -141,7 +141,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
 const lab={};Object.keys(P).forEach(i=>{const a=par(i),q=partners(i);lab[P[i][0]+(a.length?`, child of ${a.map(x=>P[x][0]).join(' and ')}`:q.length?`, partner of ${P[q[0]][0]}`:'')]=i});
 $('names').innerHTML=Object.keys(lab).map(n=>`<option value="${n}">`).join('');
 $('q').oninput=e=>{if(lab[e.target.value])goto(lab[e.target.value])};
-$('q').onkeydown=e=>{if(e.key==='Enter'){const v=e.target.value.toLowerCase().trim(),L=Object.keys(lab),k=v&&(L.find(n=>P[lab[n]][0].toLowerCase()===v)||L.find(n=>P[lab[n]][0].toLowerCase().includes(v))||L.find(n=>n.toLowerCase().includes(v)));if(k)goto(lab[k]);else if(v)$('cap').textContent='No one by that name in the tree.'}};
+$('q').onkeydown=e=>{if(e.key==='Enter'){const v=e.target.value.toLowerCase().trim(),L=Object.keys(lab),k=v&&(L.find(n=>P[lab[n]][0].toLowerCase()===v)||L.find(n=>P[lab[n]][0].toLowerCase().split(/[^\p{L}’-]+/u).includes(v))||L.find(n=>P[lab[n]][0].toLowerCase().includes(v))||L.find(n=>n.toLowerCase().includes(v)));if(k)goto(lab[k]);else if(v)$('cap').textContent='No one by that name in the tree.'}};
 $('st').innerHTML=[
 ['1874','Chaim Vadyaev, a dye trader from Bukhara, founds a trading house in Kokand. He later moves to Jerusalem.','MT DT'],
 ['1905','The brothers buy land in the centre of Kokand for 100,000 roubles and build an Art Nouveau mansion. It is now the city hall. The same year they help found a Jewish school.','DT NS'],
@@ -156,7 +156,7 @@ $('tr').innerHTML=[['Kokand','Left 22 October 1932'],['Samarkand and Kuska','On 
 $('c1').innerHTML=s('LO');$('c2').innerHTML=s('JV');$('c3').innerHTML=s('AL')+', '+s('LA')+', '+s('JE')+', '+s('GN');$('c8').innerHTML='Told by Mikey, '+s('JD');$('c4').innerHTML=s('MO');$('c5').innerHTML=s('CA')+', '+s('OY');$('c6').innerHTML=s('JM')+', '+s('DR');$('c7').innerHTML=s('JC');
 $('srcs').innerHTML=srcs();
 const tabs=[...$('bar').children],to=a=>$(a.hash.slice(1));
-const mark=()=>{const end=scrollY+innerHeight>=document.documentElement.scrollHeight-4,on=end?tabs.at(-1):tabs.findLast(a=>to(a).getBoundingClientRect().top<innerHeight/3)||tabs[0];tabs.forEach(a=>a===on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
+const mark=()=>{const end=scrollY+innerHeight>=document.documentElement.scrollHeight-4,on=end?tabs.at(-1):tabs.findLast(a=>to(a)?.getBoundingClientRect().top<innerHeight/3)||tabs[0];tabs.forEach(a=>a===on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
 addEventListener('scroll',mark,{passive:true});addEventListener('resize',mark);
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();close();to(a).scrollIntoView();try{history.replaceState(null,'',a.hash)}catch{}});
 addEventListener('load',()=>{const a=tabs.find(a=>a.hash===location.hash);if(a)to(a).scrollIntoView();else{const i=location.hash.slice(1);if(Object.hasOwn(P,i)){$('zoom').scrollIntoView();goto(i)}}mark()});
