@@ -973,8 +973,8 @@
 0 @I147@ INDI
 1 NAME Daniele Esther /Elbaz/
 1 SEX F
-1 NOTE She has three children, Natasha, Emma and Olivia. She shares her middle name with her grandmother Esther. The Jewish Chronicle announced her marriage to Robert Fletcher. Sources: T
-2 CONC he Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148; Told by Mikey
+1 NOTE She has three children, Natasha, Emma and Olivia. She shares her middle name with her grandmother Esther. Sources: The Jewish Chronicle, family notices, on MyHeritage https://www.m
+2 CONC yheritage.com/research/collection/the-jewish-chronicle/colid-10148; Told by Mikey
 1 FAMC @F39@
 1 FAMS @F42@
 0 @I148@ INDI
@@ -1022,51 +1022,47 @@
 1 NOTE Child of Corinne and Jack. Sources: Told by Mikey
 1 FAMC @F41@
 0 @I158@ INDI
-1 NAME Robert /Fletcher/
-1 NOTE Married Daniele. Sources: The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
-1 FAMS @F42@
-0 @I159@ INDI
 1 NAME Natasha /Fletcher/
-1 NOTE Child of Daniele and Robert. Sources: Told by Mikey
+1 NOTE Child of Daniele. Sources: Told by Mikey
+1 FAMC @F42@
+0 @I159@ INDI
+1 NAME Emma /Fletcher/
+1 NOTE Child of Daniele. Sources: Told by Mikey
 1 FAMC @F42@
 0 @I160@ INDI
-1 NAME Emma /Fletcher/
-1 NOTE Child of Daniele and Robert. Sources: Told by Mikey
+1 NAME Olivia /Fletcher/
+1 NOTE Child of Daniele. Sources: Told by Mikey
 1 FAMC @F42@
 0 @I161@ INDI
-1 NAME Olivia /Fletcher/
-1 NOTE Child of Daniele and Robert. Sources: Told by Mikey
-1 FAMC @F42@
-0 @I162@ INDI
 1 NAME Jane /Elbaz/
 1 NOTE Married Eric. Her surname before she married isn’t recorded here yet. Sources: Told by Mikey
 1 FAMS @F43@
-0 @I163@ INDI
+0 @I162@ INDI
 1 NAME Joseph /Elbaz/
 1 NOTE Child of Eric and Jane. Sources: Told by Mikey
 1 FAMC @F43@
-0 @I164@ INDI
+0 @I163@ INDI
 1 NAME Sammy /Elbaz/
 1 NOTE Child of Eric and Jane. Sources: Told by Mikey
 1 FAMC @F43@
-0 @I165@ INDI
+0 @I164@ INDI
 1 NAME Lucy /Elbaz/
 1 NOTE Child of Eric and Jane. Sources: Told by Mikey
 1 FAMC @F43@
-0 @I166@ INDI
+0 @I165@ INDI
 1 NAME Sidney /Alexander/
 1 SEX M
 1 NOTE Judy’s father. The Jewish Chronicle calls Judy the only child of Sidney and Aimee. Sources: The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/research/
 2 CONC collection/the-jewish-chronicle/colid-10148
 1 FAMS @F52@
-0 @I167@ INDI
+0 @I166@ INDI
 1 NAME Aimee /Lazar/
 1 SEX F
 1 NOTE Judy’s mother. Her death notice names Joanne, Tony and Jeremy as her grandchildren. She lived to see Tony and Patricia engaged. Sources: The Jewish Chronicle, family notices, on My
 2 CONC Heritage https://www.myheritage.com/research/collection/the-jewish-chronicle/colid-10148
 1 FAMC @F51@
 1 FAMS @F52@
-0 @I168@ INDI
+0 @I167@ INDI
 1 NAME Millie /Lazar/
 1 SEX F
 1 NOTE Aimee’s mother. She is named in a Jewish Chronicle notice, and Aimee had a brother, Roger. Sources: The Jewish Chronicle, family notices, on MyHeritage https://www.myheritage.com/r
@@ -1295,17 +1291,16 @@
 1 CHIL @I156@
 1 CHIL @I157@
 0 @F42@ FAM
-1 HUSB @I158@
 1 WIFE @I147@
+1 CHIL @I158@
 1 CHIL @I159@
 1 CHIL @I160@
-1 CHIL @I161@
 0 @F43@ FAM
 1 HUSB @I148@
-1 WIFE @I162@
+1 WIFE @I161@
+1 CHIL @I162@
 1 CHIL @I163@
 1 CHIL @I164@
-1 CHIL @I165@
 0 @F44@ FAM
 1 HUSB @I144@
 1 CHIL @I143@
@@ -1337,10 +1332,10 @@
 1 CHIL @I117@
 1 CHIL @I118@
 0 @F51@ FAM
-1 HUSB @I168@
-1 CHIL @I167@
+1 HUSB @I167@
+1 CHIL @I166@
 0 @F52@ FAM
-1 HUSB @I166@
-1 WIFE @I167@
+1 HUSB @I165@
+1 WIFE @I166@
 1 CHIL @I13@
 0 TRLR
